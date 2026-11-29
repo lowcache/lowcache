@@ -1,0 +1,196 @@
+{
+  "devices": [
+    {
+      "modelId": "g305",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_blue.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext5",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_blue.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lilac.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lilac.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext8",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext9",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext10",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mint.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext11",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mint.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext12",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white_se.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g305_ext13",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white_se.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

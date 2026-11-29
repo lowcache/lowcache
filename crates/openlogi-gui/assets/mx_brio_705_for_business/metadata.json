@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1280,
+        "height": 800
+      }
+    },
+    {
+      "key": "device_camera_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "deviceImageClass": "device_image_camera",
+      "defaultPresetsNamesPerTab": [
+        "MATISSE_PRESETS_EXPOSURE_DEFAULT",
+        "MATISSE_PRESETS_IMAGE_DEFAULT",
+        "MATISSE_PRESETS_CROP_DEFAULT",
+        "MATISSE_PRESETS_FOCUS_DEFAULT"
+      ],
+      "presetIconColors": [
+        {
+          "MATISSE_PRESETS_IMAGE_BW": "rgb(57, 57, 57)"
+        },
+        {
+          "MATISSE_PRESETS_IMAGE_WARMER": "rgb(227, 200, 145)"
+        },
+        {
+          "MATISSE_PRESETS_IMAGE_COOLER": "rgb(174, 208, 218)"
+        }
+      ],
+      "assignments": [
+        {
+          "slotId": "brio-705-091d_webcam_camera_settings",
+          "slotName": "SLOT_NAME_WEBCAM_CAMERA_SETTINGS",
+          "disableAssignmentClick": true
+        }
+      ]
+    }
+  ]
+}

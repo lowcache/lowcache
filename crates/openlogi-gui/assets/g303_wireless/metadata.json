@@ -1,0 +1,111 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      },
+      "assignments": [
+        {
+          "slotId": "g303wireless_g1_m1",
+          "marker": {
+            "x": 366,
+            "y": 570
+          },
+          "label": {
+            "x": -1400,
+            "y": 570
+          }
+        },
+        {
+          "slotId": "g303wireless_g2_m1",
+          "marker": {
+            "x": 1092,
+            "y": 570
+          },
+          "label": {
+            "x": 2840,
+            "y": 570
+          }
+        },
+        {
+          "slotId": "g303wireless_g3_m1",
+          "marker": {
+            "x": 730,
+            "y": 650
+          },
+          "label": {
+            "x": 730,
+            "y": -242
+          }
+        },
+        {
+          "slotId": "g303wireless_g4_m1",
+          "marker": {
+            "x": 30,
+            "y": 1550
+          },
+          "label": {
+            "x": -1400,
+            "y": 1550
+          }
+        },
+        {
+          "slotId": "g303wireless_g5_m1",
+          "marker": {
+            "x": 60,
+            "y": 1100
+          },
+          "label": {
+            "x": -1400,
+            "y": 1100
+          }
+        },
+        {
+          "slotId": "g303wireless_g6_m1",
+          "marker": {
+            "x": 730,
+            "y": 1250
+          },
+          "label": {
+            "x": 2840,
+            "y": 1250
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 547.2,
+                    "y": 2249,
+                    "width": 379.5,
+                    "height": 395.5
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_side",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      }
+    }
+  ],
+  "dimensions": {
+    "width": 65024,
+    "height": 117000,
+    "depth": 36830
+  }
+}

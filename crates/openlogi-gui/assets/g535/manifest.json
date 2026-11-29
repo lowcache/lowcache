@@ -1,0 +1,74 @@
+{
+  "devices": [
+    {
+      "modelId": "g535",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        }
+      ]
+    },
+    {
+      "modelId": "g535_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        }
+      ]
+    },
+    {
+      "modelId": "g535_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mint.png"
+        }
+      ]
+    },
+    {
+      "modelId": "g535_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "images/device/e8f16e7c-30d4-4605-b8c9-9ab0fc5c28d9"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "splash",
+      "src": "splash.json"
+    },
+    {
+      "key": "splash_image_1",
+      "src": "splash_image_1.png"
+    },
+    {
+      "key": "splash_image_2",
+      "src": "splash_image_2.png"
+    },
+    {
+      "key": "splash_image_3",
+      "src": "splash_image_3.png"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

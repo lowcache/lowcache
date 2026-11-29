@@ -1,0 +1,415 @@
+{
+  "devices": [
+    {
+      "modelId": "2b378",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "macros_onboarding",
+          "src": "macros_onboarding.gif"
+        },
+        {
+          "key": "macros_onboarding_dark",
+          "src": "macros_onboarding_dark.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b378_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "macros_onboarding",
+          "src": "macros_onboarding.gif"
+        },
+        {
+          "key": "macros_onboarding_dark",
+          "src": "macros_onboarding_dark.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b378_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "macros_onboarding",
+          "src": "macros_onboarding.gif"
+        },
+        {
+          "key": "macros_onboarding_dark",
+          "src": "macros_onboarding_dark.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b378_ext128",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "macros_onboarding",
+          "src": "macros_onboarding.gif"
+        },
+        {
+          "key": "macros_onboarding_dark",
+          "src": "macros_onboarding_dark.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b378_ext129",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "macros_onboarding",
+          "src": "macros_onboarding.gif"
+        },
+        {
+          "key": "macros_onboarding_dark",
+          "src": "macros_onboarding_dark.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

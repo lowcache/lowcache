@@ -1,0 +1,35 @@
+{
+  "devices": [
+    {
+      "modelId": "2b03b",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

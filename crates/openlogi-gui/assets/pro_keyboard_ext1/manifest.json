@@ -1,0 +1,124 @@
+{
+  "devices": [
+    {
+      "modelId": "pro_keyboard_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mx.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mx.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mx.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_mx.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_shroud.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_kda.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_keyboard_ext8",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    }
+  ],
+  "resources": []
+}

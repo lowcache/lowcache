@@ -1,0 +1,1666 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 3598,
+        "height": 1315
+      },
+      "assignmentOffset": {
+        "x": 800,
+        "y": 0
+      },
+      "assignments": [
+        {
+          "slotId": "g413_g1_m1",
+          "marker": {
+            "x": 370,
+            "y": 300
+          },
+          "label": {
+            "x": -1200,
+            "y": 300
+          }
+        },
+        {
+          "slotId": "g413_g2_m1",
+          "marker": {
+            "x": 525,
+            "y": 300
+          },
+          "label": {
+            "x": -1200,
+            "y": 550
+          }
+        },
+        {
+          "slotId": "g413_g3_m1",
+          "marker": {
+            "x": 680,
+            "y": 300
+          },
+          "label": {
+            "x": -1200,
+            "y": 800
+          }
+        },
+        {
+          "slotId": "g413_g4_m1",
+          "marker": {
+            "x": 835,
+            "y": 300
+          },
+          "label": {
+            "x": -1200,
+            "y": 1050
+          }
+        },
+        {
+          "slotId": "g413_g5_m1",
+          "marker": {
+            "x": 1090,
+            "y": 306
+          },
+          "label": {
+            "x": 500,
+            "y": -750
+          }
+        },
+        {
+          "slotId": "g413_g6_m1",
+          "marker": {
+            "x": 1250,
+            "y": 306
+          },
+          "label": {
+            "x": 750,
+            "y": -500
+          }
+        },
+        {
+          "slotId": "g413_g7_m1",
+          "marker": {
+            "x": 1400,
+            "y": 306
+          },
+          "label": {
+            "x": 1000,
+            "y": -250
+          }
+        },
+        {
+          "slotId": "g413_g8_m1",
+          "marker": {
+            "x": 1555,
+            "y": 306
+          },
+          "label": {
+            "x": 1250,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "g413_g9_m1",
+          "marker": {
+            "x": 1820,
+            "y": 306
+          },
+          "label": {
+            "x": 2000,
+            "y": -750
+          }
+        },
+        {
+          "slotId": "g413_g10_m1",
+          "marker": {
+            "x": 1975,
+            "y": 306
+          },
+          "label": {
+            "x": 2250,
+            "y": -500
+          }
+        },
+        {
+          "slotId": "g413_g11_m1",
+          "marker": {
+            "x": 2130,
+            "y": 306
+          },
+          "label": {
+            "x": 2500,
+            "y": -250
+          }
+        },
+        {
+          "slotId": "g413_g12_m1",
+          "marker": {
+            "x": 2285,
+            "y": 306
+          },
+          "label": {
+            "x": 2750,
+            "y": 0
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "PERKEY_KEYBOARD",
+          "disableable": true,
+          "components": [
+            {
+              "id": 41,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 53,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 58,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 311,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 59,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 465,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 60,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 619,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 61,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 773,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 62,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1031,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 63,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1185,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 64,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1339,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 65,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1494,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 66,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1752,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 67,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1906,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 68,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2061,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 69,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2215,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 70,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2424,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 71,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2578,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 72,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2733,
+                    "y": 306,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 53,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 53,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 30,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 207,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 31,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 362,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 32,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 516,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 33,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 670,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 34,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 825,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 35,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 979,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 36,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1134,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 37,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1288,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 38,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1443,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 39,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1597,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 45,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1752,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 46,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1906,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 42,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2061,
+                    "y": 501,
+                    "width": 294,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 73,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2424,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 74,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2578,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 75,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2733,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 83,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2941,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 84,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3096,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 85,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3250,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 86,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3405,
+                    "y": 501,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 43,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 53,
+                    "y": 656,
+                    "width": 216,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 20,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 284,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 26,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 439,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 8,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 594,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 21,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 748,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 23,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 903,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 28,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1057,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 24,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1211,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 12,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1365,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 18,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1520,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 19,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1675,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 47,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1829,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 48,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1984,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 76,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2424,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 77,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2578,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 78,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2733,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 95,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2941,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 96,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3096,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 97,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3250,
+                    "y": 656,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 87,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3405,
+                    "y": 656,
+                    "width": 140,
+                    "height": 293
+                  }
+                }
+              ]
+            },
+            {
+              "id": 94,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3250,
+                    "y": 809,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 57,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 53,
+                    "y": 810,
+                    "width": 254,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 4,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 323,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 22,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 477,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 7,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 632,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 9,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 786,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 10,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 941,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 11,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1095,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 13,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1250,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 14,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1404,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 15,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1559,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 51,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1713,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 52,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1868,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 50,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2022,
+                    "y": 811,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 40,
+              "renderings": [
+                {
+                  "type": "path",
+                  "d": "M2152,657 L2339,657 C2346.73199,657 2353,663.268014 2353,671 L2353,936.745596 C2353,944.477583 2346.73199,950.745596 2339,950.745596 L2193.3986,950.745596 C2185.66662,950.745596 2179.3986,944.477583 2179.3986,936.745596 L2179.3986,804.56213 C2179.3986,800.143852 2175.81688,796.56213 2171.3986,796.56213 L2152,796.56213 C2144.26801,796.56213 2138,790.294117 2138,782.56213 L2138,671 C2138,663.268014 2144.26801,657 2152,657 Z"
+                }
+              ]
+            },
+            {
+              "id": 92,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2942,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 93,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3096,
+                    "y": 810,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 225,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 52,
+                    "y": 964,
+                    "width": 176,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 100,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 244,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 29,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 401,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 27,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 555,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 6,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 710,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 25,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 864,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 5,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1018,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 17,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1172,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 16,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1326,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 54,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1481,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 55,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1635,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 56,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1788,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 229,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1945,
+                    "y": 964,
+                    "width": 409,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 82,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2578,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 89,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2941,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 90,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3096,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 91,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3250,
+                    "y": 964,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 88,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3405,
+                    "y": 964,
+                    "width": 140,
+                    "height": 295
+                  }
+                }
+              ]
+            },
+            {
+              "id": 224,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 53,
+                    "y": 1119,
+                    "width": 216,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 228,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2138,
+                    "y": 1119,
+                    "width": 216,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 226,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 476,
+                    "y": 1119,
+                    "width": 177,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 230,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1562,
+                    "y": 1119,
+                    "width": 177,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 101,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1947,
+                    "y": 1119,
+                    "width": 177,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 80,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2423,
+                    "y": 1119,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 99,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3250,
+                    "y": 1119,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 79,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2732,
+                    "y": 1119,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 227,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 284,
+                    "y": 1119,
+                    "width": 177,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 231,
+              "fnKey": true,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 1754,
+                    "y": 1119,
+                    "width": 177,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 44,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 669,
+                    "y": 1119,
+                    "width": 878,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 98,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2941,
+                    "y": 1119,
+                    "width": 295,
+                    "height": 140
+                  }
+                }
+              ]
+            },
+            {
+              "id": 81,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2578,
+                    "y": 1119,
+                    "width": 140,
+                    "height": 140
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "PERKEY_INDICATOR",
+          "components": [
+            {
+              "id": 2,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 3080,
+                    "y": 368,
+                    "width": 42,
+                    "height": 21
+                  }
+                }
+              ]
+            },
+            {
+              "id": 3,
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 2994,
+                    "y": 368,
+                    "width": 42,
+                    "height": 21
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "width": 444500,
+    "height": 129540,
+    "depth": 35560
+  },
+  "glow": {
+    "width": 960,
+    "height": 351,
+    "runs": [88341,3,3,2,4,2,59,9,32,9,32,10,31,5,3,2,59,10,32,5,2,2,32,11,31,5,1,3,60,5,1,3,30,5,1,3,1,3,30,8,2,2,28,5,1,3,1,3,365,17,56,11,30,11,30,12,29,7,1,4,57,13,29,11,30,13,29,11,58,11,28,15,28,14,26,15,52,1,3,1,26,1,3,1,48,1,226,19,54,12,29,13,28,14,27,14,56,13,28,13,29,14,27,13,56,13,27,16,26,16,25,16,39,19,23,19,22,19,220,21,53,13,28,13,28,14,27,14,56,13,28,13,28,15,27,14,55,14,25,18,25,16,24,18,37,21,21,21,20,21,219,20,54,13,28,14,27,13,28,14,56,13,28,13,28,14,28,14,55,14,25,18,25,16,24,18,36,23,19,22,19,23,218,19,55,13,28,13,28,14,27,14,56,13,28,14,27,14,28,14,55,14,25,19,24,16,24,18,36,22,20,22,19,22,219,20,54,13,28,13,28,14,27,15,55,14,27,14,27,13,29,14,55,14,25,19,24,16,24,17,37,22,20,22,19,22,219,21,53,13,28,13,28,14,27,15,55,14,27,14,27,13,29,14,55,13,26,18,25,16,24,18,36,23,18,24,18,23,218,21,53,12,29,14,27,14,27,14,56,13,28,14,28,11,30,14,55,12,27,18,25,16,24,18,37,21,20,23,19,21,220,19,55,11,29,13,28,13,29,13,56,12,29,13,29,10,31,13,56,12,28,16,26,16,25,17,38,19,22,21,21,19,222,17,56,4,2,4,31,4,1,6,30,4,2,5,30,4,4,4,58,4,1,5,31,4,2,5,31,3,2,3,33,4,2,5,58,4,2,4,30,3,3,8,28,4,2,8,27,3,3,9,40,1,2,1,2,1,1,1,2,2,2,2,24,2,2,2,2,1,1,6,1,1,24,1,2,1,2,1,1,2,2,2,1,2,224,4,1,3,3,4,59,1,4,2,33,2,3,4,32,2,4,2,34,1,6,1,61,2,3,3,33,2,4,2,34,1,4,1,35,2,4,2,61,2,4,2,32,1,5,1,3,2,30,2,4,2,2,2,29,1,5,1,1,5,8398,2,36,7,68,1,38,2,804,5,34,9,61,8,36,5,37,3,36,9,50,5,77,4,580,7,32,11,59,10,34,7,35,5,34,11,48,7,75,6,579,8,31,12,57,12,32,8,34,7,32,12,48,7,74,8,577,9,31,12,57,11,33,8,34,7,33,11,48,6,75,7,579,7,33,10,59,9,35,6,36,5,35,9,50,4,77,5,581,5,35,8,62,1,2,3,38,3,39,2,37,1,2,1,1,2,52,2,80,2,626,3,19809,3,35,4,36,7,42,2,36,6,34,3,40,7,36,4,35,4,36,4,545,4,35,6,33,6,34,9,40,4,34,8,32,5,38,9,34,6,33,6,34,6,543,6,33,8,31,8,33,10,38,6,33,9,30,7,36,10,33,8,31,8,32,8,40,3,498,8,32,8,30,9,33,9,38,7,33,9,30,7,36,10,32,9,30,10,31,9,38,5,35,7,455,8,32,8,30,10,33,8,37,8,32,9,30,8,37,9,32,10,28,11,30,10,37,7,33,9,315,2,137,8,32,8,31,9,33,8,36,9,32,10,29,9,37,7,33,9,29,11,30,11,35,8,32,11,53,4,256,5,135,8,33,7,32,7,34,9,35,10,31,10,28,11,36,7,33,10,29,10,30,11,35,8,33,10,52,6,70,11,27,2,1,8,2,6,22,4,1,4,1,9,39,2,1,8,2,2,32,6,36,3,96,8,33,7,31,8,34,9,34,12,31,9,28,11,35,7,33,11,29,9,31,11,36,7,34,8,52,12,64,13,25,21,20,21,37,17,31,6,35,5,36,6,54,6,34,7,30,9,33,10,34,11,32,9,28,11,35,7,33,11,30,8,31,10,38,5,36,6,52,14,63,13,24,22,19,23,36,18,29,7,34,7,34,8,54,4,35,10,27,10,32,9,36,10,31,10,29,9,35,7,35,10,30,7,33,9,39,3,94,16,62,13,24,22,19,23,35,19,29,7,33,9,32,10,54,1,37,11,26,14,28,8,38,8,33,8,31,7,36,7,36,8,31,6,4,1,30,7,3,1,35,3,95,16,62,13,24,22,19,23,35,19,29,6,34,9,32,10,53,3,36,11,27,14,28,6,2,6,34,4,35,6,32,7,3,2,32,6,37,6,33,5,3,4,28,6,3,4,32,5,95,14,63,14,23,22,19,22,36,19,29,6,35,8,32,10,52,6,33,13,27,14,29,4,1,8,32,4,37,6,30,9,1,4,31,7,36,5,34,6,1,6,27,6,2,6,30,7,95,12,64,13,24,22,20,20,38,18,28,7,35,7,34,8,52,7,32,14,27,15,27,15,30,5,36,7,30,15,31,6,36,6,32,14,27,7,1,6,31,6,36,6,53,7,70,11,26,20,21,4,1,5,1,8,39,17,29,6,37,5,95,8,30,15,26,17,25,16,29,7,34,7,31,16,30,7,35,6,31,14,28,15,31,6,34,8,53,5,72,3,1,5,28,2,1,2,1,5,2,5,23,2,3,3,3,3,1,2,41,15,30,6,38,1,1,1,97,7,31,14,25,18,24,17,29,7,34,7,30,17,29,9,34,6,31,14,27,16,31,6,33,9,54,3,255,4,138,8,30,15,25,18,24,17,29,7,34,6,31,17,28,10,34,6,31,14,26,10,1,6,31,6,33,9,313,1,140,8,30,15,25,18,24,17,30,6,35,6,30,17,28,10,34,5,32,14,26,17,31,6,34,7,455,8,30,15,25,17,26,16,31,4,36,6,31,15,30,9,33,7,32,13,26,17,30,7,35,5,457,6,32,13,27,15,27,15,33,2,38,6,30,9,36,9,34,6,33,13,26,16,30,6,500,2,35,12,28,14,28,13,75,4,31,9,37,7,35,5,34,5,2,6,27,14,31,5,539,10,30,4,2,6,35,6,77,2,32,8,39,5,37,3,36,3,4,4,29,6,2,4,33,3,745,6,129,2,39,2,783,4,17038,3,1,1,2,3,757,7,36,4,38,4,103,12,498,3,254,9,34,6,36,6,101,14,454,3,1,3,35,5,253,10,32,8,34,8,99,16,452,9,33,7,252,10,32,9,32,10,99,15,43,2,38,6,31,6,39,5,37,6,35,2,3,2,34,2,3,3,36,3,38,4,36,5,32,11,31,9,251,9,32,10,31,11,99,15,42,4,36,8,29,8,37,7,35,8,33,9,32,10,34,5,36,6,34,8,30,11,31,9,252,8,32,10,31,11,99,15,41,6,34,10,27,10,35,9,33,10,31,11,30,11,33,7,34,8,32,10,30,9,33,8,111,10,30,6,1,6,26,4,1,3,2,6,1,2,43,7,33,10,31,11,100,13,41,8,32,11,27,10,35,10,32,10,31,11,30,12,32,7,33,10,31,10,31,7,34,7,111,12,28,15,24,21,42,7,33,10,32,9,101,12,42,8,33,9,28,9,36,10,32,10,32,9,31,12,32,7,32,12,30,11,31,1,2,2,36,5,111,13,28,16,22,23,40,7,34,10,33,8,101,12,42,8,34,8,28,9,36,10,33,8,33,9,31,12,32,7,32,12,30,11,38,3,32,3,4,3,105,13,28,16,22,23,40,7,34,10,33,7,102,13,40,10,33,7,29,9,36,9,35,6,35,7,32,12,32,7,32,12,30,10,38,5,30,5,2,5,104,14,27,17,21,23,40,6,36,8,34,6,103,13,40,10,32,9,28,9,36,9,35,6,35,7,32,12,32,7,32,12,30,9,34,3,2,6,28,14,103,15,26,16,22,23,41,4,37,8,35,4,104,13,39,12,30,11,27,10,1,3,31,10,34,6,35,7,32,12,32,7,32,12,30,8,34,12,27,15,103,15,26,16,22,23,42,2,37,10,35,2,105,13,39,12,30,11,27,15,30,11,33,6,35,7,33,10,33,7,33,10,31,7,34,13,27,8,1,6,104,13,28,14,24,21,37,1,2,1,1,3,1,1,3,4,28,10,28,3,1,3,2,2,1,5,98,13,38,12,30,11,27,16,29,11,33,6,35,6,35,8,34,7,34,8,32,7,34,12,28,8,1,6,105,11,30,5,1,6,26,2,3,3,2,6,1,2,37,19,27,11,26,19,96,14,39,4,2,4,32,9,29,16,29,9,35,4,37,5,36,6,36,5,36,6,34,5,34,13,29,14,239,21,26,10,26,21,95,14,40,2,4,2,34,7,31,15,30,2,2,3,37,2,39,3,38,4,38,3,38,4,36,3,35,13,28,15,239,21,27,8,26,23,95,13,124,10,319,13,27,15,239,21,28,6,27,23,96,11,125,10,320,2,1,9,28,14,239,21,28,6,27,22,100,7,126,11,325,6,29,5,1,7,239,22,27,6,27,21,102,2,2,1,128,11,325,4,30,4,3,5,240,21,28,6,28,19,237,9,362,1,6,1,243,19,29,6,29,3,2,4,2,6,239,7,663,4,287,5,665,2,2634,3,4,2,950,5,2,4,316,4,628,13,314,6,626,14,313,8,624,15,313,9,623,15,312,10,624,13,314,8,626,11,316,6,627,7,321,4,629,5,323,2,632,1,5002,2,37,4,39,2,626,1,248,4,35,7,36,4,580,3,1,3,36,5,245,6,33,9,34,6,578,9,34,7,243,7,33,9,33,7,169,2,41,1,38,3,39,4,39,2,42,1,39,1,41,1,37,1,39,1,36,11,32,9,242,7,32,10,33,7,167,6,37,5,34,7,36,6,36,6,33,4,2,3,37,4,33,4,1,4,34,4,36,3,4,3,28,10,33,9,241,8,32,9,33,9,98,2,3,1,2,2,2,2,2,3,48,8,35,7,32,9,34,8,34,8,31,11,35,6,31,11,32,6,34,5,2,5,27,11,32,8,241,9,32,10,32,10,95,23,45,10,33,9,30,11,32,10,32,9,31,12,34,6,31,11,31,7,33,13,27,12,30,9,240,11,32,9,31,11,94,25,43,12,31,9,31,12,31,9,32,11,30,12,34,6,31,10,32,7,33,13,28,11,31,8,240,11,32,9,31,11,93,27,42,12,31,8,32,12,31,9,31,12,30,12,34,6,31,9,33,7,33,13,29,10,31,9,239,11,31,10,31,11,93,27,42,13,31,8,31,12,31,9,31,12,30,12,33,7,31,8,34,7,33,13,28,11,30,10,240,9,32,9,33,9,94,27,42,13,31,9,30,12,31,9,31,12,30,12,32,8,31,9,33,8,32,13,29,9,32,9,241,8,33,7,35,7,95,27,42,12,32,9,30,12,31,8,32,12,30,12,31,9,31,10,32,9,31,13,30,7,33,8,241,8,35,5,37,7,95,25,44,11,31,10,30,11,32,7,34,11,30,12,31,9,31,11,31,10,30,13,29,7,33,10,239,11,72,11,95,23,45,12,30,9,31,11,32,6,36,10,30,12,31,8,32,11,31,10,30,13,29,7,3,2,28,10,238,13,70,13,96,4,2,3,2,2,3,4,47,10,32,7,33,9,34,5,37,8,32,10,33,6,34,10,32,9,31,12,28,9,1,4,27,13,234,15,68,15,164,7,34,5,35,6,37,3,39,5,35,3,2,3,35,4,36,3,1,4,34,7,33,3,3,4,29,15,26,14,233,15,68,15,574,16,25,14,234,13,70,13,575,15,26,15,234,12,71,12,575,14,27,15,234,7,80,7,576,13,28,8,2,5,235,5,83,4,578,11,29,6,5,3,238,2,85,2,580,6,34,4,918,3,36,2,17095,4,81,3,348,1,39,2,38,5,438,6,79,5,33,1,311,4,37,4,36,7,144,2,290,8,77,6,32,3,309,6,35,6,34,9,142,5,287,10,76,6,31,5,212,2,93,8,33,8,33,10,140,7,287,9,75,7,29,8,210,5,91,8,32,10,32,9,141,8,35,3,2,3,1,4,30,4,1,4,35,5,34,3,3,3,33,6,35,3,3,3,34,7,76,6,30,9,208,7,90,8,33,9,33,8,94,4,2,1,1,8,32,8,33,14,29,11,33,7,32,11,31,8,33,11,33,7,36,3,37,6,30,9,70,2,1,1,2,10,121,9,89,8,34,8,33,8,93,19,29,9,32,16,28,11,32,9,31,12,30,9,32,12,32,6,36,5,35,7,30,9,69,18,119,10,90,7,34,7,34,9,91,20,29,8,34,15,29,10,31,10,31,11,31,10,30,13,32,6,35,7,34,6,32,7,69,20,118,11,89,7,33,8,33,10,90,22,28,7,35,14,30,9,31,11,31,11,31,10,30,13,31,7,35,7,34,6,33,5,69,21,118,10,90,7,32,10,32,10,91,20,30,4,37,14,31,7,32,10,33,9,32,10,30,13,32,6,36,5,36,4,35,3,70,20,120,8,91,7,32,10,32,9,92,20,37,3,32,13,31,8,31,10,33,9,32,10,30,13,33,4,38,3,38,3,108,20,121,6,93,5,33,10,33,7,92,21,34,7,31,12,31,9,31,11,33,8,32,11,29,13,34,2,39,4,37,4,33,5,69,20,121,6,93,4,35,8,35,5,94,19,33,10,30,12,30,11,31,11,32,7,33,10,30,13,34,3,37,6,35,6,31,7,1,6,61,20,121,6,89,2,1,1,1,5,34,6,35,1,3,1,96,13,1,3,32,12,31,11,30,11,32,9,33,7,33,10,31,12,33,5,36,6,35,6,30,16,61,13,1,4,122,6,87,14,32,6,29,8,2,9,89,2,1,1,2,1,1,1,1,1,3,1,32,14,30,10,31,11,33,7,35,5,34,9,32,11,33,6,36,6,35,6,30,17,62,2,1,1,2,4,4,1,123,6,86,16,31,6,28,21,135,14,31,3,2,3,33,4,1,4,35,5,37,3,36,7,34,4,2,3,34,6,36,6,35,6,30,17,201,4,87,17,29,8,26,23,134,15,280,6,35,7,35,6,30,16,203,2,88,17,28,10,25,23,135,14,280,5,36,6,36,6,30,15,294,17,28,11,24,23,136,6,1,6,281,3,37,6,37,4,32,7,1,5,295,17,28,10,25,23,138,3,3,5,322,4,40,1,34,5,302,16,29,10,25,23,145,3,324,2,384,14,31,8,27,4,1,16,860,5,2,5,34,5,29,2,3,3,2,3,2,1,1,2,908,2,3913,4,2,11,941,20,939,22,938,23,937,23,937,23,937,24,937,23,938,21,940,2,1,1,5,1,1,3,3,1,5646,3,956,5,954,7,228,4,605,2,113,9,56,3,162,12,435,9,158,4,111,10,55,5,160,13,434,11,114,3,39,6,39,3,68,11,54,6,101,14,43,15,40,2,1,7,275,2,1,7,2,7,38,9,41,13,43,14,55,5,38,6,38,5,67,11,53,7,100,16,42,15,39,12,131,14,128,21,36,11,40,13,42,16,53,11,33,6,33,11,66,11,53,6,100,17,42,15,38,14,129,16,126,23,34,12,40,13,41,17,52,13,32,6,32,13,65,10,55,4,100,18,42,15,38,13,130,17,125,24,33,12,40,13,40,18,51,15,31,7,30,15,65,9,56,2,101,19,41,15,37,14,129,18,124,24,34,12,40,13,40,19,50,16,29,9,29,15,66,7,160,20,40,15,37,14,130,17,124,25,33,12,40,13,41,19,49,15,29,10,29,15,67,5,162,19,40,15,37,14,130,16,125,25,33,12,40,13,41,19,50,13,30,11,29,13,69,3,164,17,41,15,37,13,133,13,127,12,1,11,34,11,40,13,42,17,52,11,31,10,32,10,66,4,1,5,52,9,101,4,1,10,42,15,38,2,1,8,274,3,1,7,3,9,36,2,1,2,2,2,41,12,44,4,1,4,1,5,54,5,37,9,36,5,66,12,50,11,158,13,434,11,114,3,39,7,38,3,67,13,48,13,159,11,435,8,159,4,109,14,48,13,166,2,605,2,110,14,48,14,884,14,48,15,884,13,48,15,884,12,49,15,885,4,1,5,51,13,23106]
+  }
+}

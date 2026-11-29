@@ -1,0 +1,140 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "performance-mx-4101a_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 70,
+            "y": 17
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 41,
+            "y": 30
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentButtonStyles": {
+            "marginTop": 3
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c89",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 19.5,
+            "y": 54.5
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c91",
+          "slotName": "SLOT_NAME_LEFT_SCROLL_BUTTON",
+          "marker": {
+            "x": 64,
+            "y": 18
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c93",
+          "slotName": "SLOT_NAME_RIGHT_SCROLL_BUTTON",
+          "marker": {
+            "x": 75.5,
+            "y": 22
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c94",
+          "slotName": "SLOT_NAME_SMART_ZOOM",
+          "marker": {
+            "x": 38,
+            "y": 37
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 47,
+            "y": 44
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "performance-mx-4101a_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 74.5,
+            "y": 52
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "performance-mx-4101a_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 72,
+            "y": 19
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "devices": [
+    {
+      "modelId": "10000001",
+      "resources": [
+        {
+          "key": "dynamic_slots_metadata",
+          "src": "dynamic_slots_metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "available_card_tags_slot.json"
+    },
+    {
+      "key": "database_dynamic_slots",
+      "src": "dynamic_slots.json"
+    }
+  ]
+}

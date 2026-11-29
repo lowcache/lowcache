@@ -1,0 +1,79 @@
+{
+  "devices": [
+    {
+      "modelId": "g203",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

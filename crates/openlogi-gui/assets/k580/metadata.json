@@ -1,0 +1,245 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "borderRadius": 4
+      },
+      "assignments": [
+        {
+          "slotId": "k580-6b35a_c254",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 6.93,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 11.9,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c189",
+          "slotName": "SLOT_NAME_BACK",
+          "marker": {
+            "x": 16.9,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 22.2,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "marker": {
+            "x": 27.3,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 32.3,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "marker": {
+            "x": 37.3,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 42.5,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 47.5,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        },
+        {
+          "slotId": "k580-6b35a_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 52.5,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 113,
+            "height": 80,
+            "configPanelChangeWidth": -8.8
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -18,
+          "left": 0
+        },
+        "hotSpot": {
+          "width": 116,
+          "height": 79,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 11,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "k580-6b35a_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 57.7,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "k580-6b35a_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 62.7,
+            "y": 21.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "devices": [
+    {
+      "modelId": "g203_lightsync",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_blue.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext5",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_blue.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext8",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lilac.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g203_lightsync_ext9",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lilac.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

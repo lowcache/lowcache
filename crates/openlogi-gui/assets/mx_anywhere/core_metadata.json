@@ -1,0 +1,135 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 687,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 687,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "mx-anywhere-41017_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 53,
+            "y": 37
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-anywhere-41017_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 3,
+            "y": 55
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-anywhere-41017_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 2,
+            "y": 42
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-anywhere-41017_c91",
+          "slotName": "SLOT_NAME_LEFT_SCROLL_BUTTON",
+          "marker": {
+            "x": 41,
+            "y": 21
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 10
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "mx-anywhere-41017_c93",
+          "slotName": "SLOT_NAME_RIGHT_SCROLL_BUTTON",
+          "marker": {
+            "x": 65,
+            "y": 21
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 10
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 687,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "mx-anywhere-41017_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 52.5,
+            "y": 57
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-anywhere-41017_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 53,
+            "y": 18
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

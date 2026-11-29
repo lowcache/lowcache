@@ -1,0 +1,972 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "preferredViewFor": "LIVE_MUTE",
+      "origin": {
+        "width": 3200,
+        "height": 3200
+      },
+      "lightingTransform": {
+        "x": 0,
+        "y": 13,
+        "scale": 3
+      },
+      "zones": [
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "path",
+                  "d": "M 690, 1285 m -85, 0 a 85, 85 0 1, 0 170, 0 a 85, 85 0 1, 0 -170, 0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "path",
+                  "d": "M 690, 1285 m -85, 0 a 85, 85 0 1, 0 170, 0 a 85, 85 0 1, 0 -170, 0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_FIVE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "593",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "580",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "583",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "603",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "638",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "725",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_SIX",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "760",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "782",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "786",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_SEVEN",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "770",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_LEFT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_RIGHT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_COMBINED",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_image_gain",
+      "preferredViewFor": "GAIN_METERING",
+      "origin": {
+        "width": 1380,
+        "height": 3120
+      },
+      "lightingTransform": {
+        "x": 0,
+        "y": 13,
+        "scale": 3
+      },
+      "zones": [
+        {
+          "id": "ZONE_FIVE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "593",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "580",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "583",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "603",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "638",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "725",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_SIX",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "760",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "782",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "786",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_SEVEN",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "770",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "path",
+                  "d": "M 690, 1285 m -85, 0 a 85, 85 0 1, 0 170, 0 a 85, 85 0 1, 0 -170, 0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_LEFT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_RIGHT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_image_mode",
+      "preferredViewFor": "MODE",
+      "origin": {
+        "width": 1380,
+        "height": 3120
+      },
+      "lightingTransform": {
+        "x": 0,
+        "y": 13,
+        "scale": 3
+      },
+      "zones": [
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "path",
+                  "d": "M 690, 1285 m -85, 0 a 85, 85 0 1, 0 170, 0 a 85, 85 0 1, 0 -170, 0"
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_LEFT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "593",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "580",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "583",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "603",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "638",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "725",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "760",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "782",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "786",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "770",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_RIGHT_SIDE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "593",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "580",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "583",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "603",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "638",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "725",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "760",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "782",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "786",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "770",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_COMBINED",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "720",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "620",
+                    "y": "1369",
+                    "width": "40",
+                    "height": "40"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "593",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "580",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "583",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "603",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "638",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "725",
+                    "y": "1190",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "760",
+                    "y": "1215",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "782",
+                    "y": "1250",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "786",
+                    "y": "1296",
+                    "width": "15",
+                    "height": "15"
+                  }
+                },
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "770",
+                    "y": "1338",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_COMBINED_CENTER_INDICATOR",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "685",
+                    "y": "1180",
+                    "width": "15",
+                    "height": "15"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_back",
+      "preferredViewFor": "POLAR_PATTERN",
+      "origin": {
+        "width": 1380,
+        "height": 3120
+      },
+      "lightingTransform": {
+        "x": 0,
+        "y": 18,
+        "scale": 2.5
+      },
+      "zones": [
+        {
+          "id": "ZONE_ONE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "550",
+                    "y": "810",
+                    "width": "35",
+                    "height": "35"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_TWO",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "614",
+                    "y": "766",
+                    "width": "35",
+                    "height": "35"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_THREE",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "700",
+                    "y": "766",
+                    "width": "35",
+                    "height": "35"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_FOUR",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "757",
+                    "y": "800",
+                    "width": "35",
+                    "height": "35"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "zonesMapping": {
+    "LIVE_MUTE": [
+      "ZONE_PRIMARY",
+      "ZONE_BRANDING"
+    ],
+    "MODE": [
+      "ZONE_LEFT_SIDE",
+      "ZONE_RIGHT_SIDE",
+      "ZONE_COMBINED"
+    ],
+    "GAIN_METERING": [
+      "ZONE_SEVEN",
+      "ZONE_SIX",
+      "ZONE_FIVE"
+    ],
+    "POLAR_PATTERN": [
+      "ZONE_ONE",
+      "ZONE_TWO",
+      "ZONE_THREE",
+      "ZONE_FOUR"
+    ]
+  },
+  "zoneNames": {
+    "ZONE_PRIMARY": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_LIVE",
+    "ZONE_BRANDING": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_MUTE",
+    "ZONE_LEFT_SIDE": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_MICROHPONE_GAIN",
+    "ZONE_RIGHT_SIDE": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_HEADPHONE_VOLUME",
+    "ZONE_COMBINED": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_SIDETONE_BLEND",
+    "ZONE_ONE": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_CARDIOID_STEREO",
+    "ZONE_TWO": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_OMNIDIRECTIONAL",
+    "ZONE_THREE": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_CARDIOID_MONO",
+    "ZONE_FOUR": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_BIDIRECTIONAL",
+    "ZONE_FIVE": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_NORMAL",
+    "ZONE_SIX": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_HIGH",
+    "ZONE_SEVEN": "DEVICE_MICROPHONE_LIGHTING_PANEL_ZONE_PEAK"
+  },
+  "setZonesIndividually": true
+}

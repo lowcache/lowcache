@@ -1,0 +1,312 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_gesture_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "signature-ai-m750-2b040-left",
+          "slotName": "SLOT_NAME_GESTURE_LEFT_BUTTON",
+          "slotDir": "left",
+          "marker": {
+            "x": -40,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040-right",
+          "slotName": "SLOT_NAME_GESTURE_RIGHT_BUTTON",
+          "slotDir": "right",
+          "marker": {
+            "x": 130,
+            "y": 30
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040-up",
+          "slotName": "SLOT_NAME_GESTURE_UP_BUTTON",
+          "slotDir": "up",
+          "marker": {
+            "x": 45,
+            "y": -15
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040-down",
+          "slotName": "SLOT_NAME_GESTURE_DOWN_BUTTON",
+          "slotDir": "down",
+          "marker": {
+            "x": 45,
+            "y": 72
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040-click",
+          "slotName": "SLOT_NAME_GESTURE_CLICK_BUTTON",
+          "slotDir": "click",
+          "marker": {
+            "x": 15,
+            "y": 40
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "signature-ai-m750-2b040_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 65,
+            "y": 18.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 23,
+            "y": 40
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 30,
+            "y": 57
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 23
+              },
+              "label": {
+                "x": -1,
+                "y": 1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_c253",
+          "slotName": "SLOT_NAME_DPI_BUTTON",
+          "marker": {
+            "x": 71,
+            "y": 37
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 15
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "signature-ai-m750-2b040_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 75,
+            "y": 60
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 65,
+            "y": 18.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_HORIZONTAL_SCROLL_FORWARD_BUTTON",
+          "marker": {
+            "x": 23,
+            "y": 40
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "arcStyle": {
+            "height": "38.4%",
+            "padding-top": "32%",
+            "padding-left": "23%"
+          }
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_HORIZONTAL_SCROLL_BACK_BUTTON",
+          "marker": {
+            "x": 30,
+            "y": 58
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "arcStyle": {
+            "height": "56.6%",
+            "padding-top": "33%",
+            "padding-left": "28.2%"
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": 2,
+          "left": 35
+        },
+        "hotSpot": {
+          "width": 30,
+          "height": 30,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "width": 11,
+          "height": 13,
+          "hotspotRadius": 84
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "signature-ai-m750-2b040_easy_switch_1",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 14,
+            "y": 38.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_easy_switch_2",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 22.6,
+            "y": 36.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_easy_switch_3",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 30.5,
+            "y": 38.2
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        },
+        {
+          "slotId": "signature-ai-m750-2b040_host_change",
+          "slotName": "SLOT_NAME_EASYSWITCH_HOST_CHANGE_BUTTON",
+          "marker": {
+            "x": 20,
+            "y": 42
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

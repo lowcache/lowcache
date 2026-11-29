@@ -1,0 +1,241 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_gesture_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "m705-4406d-left",
+          "slotName": "SLOT_NAME_GESTURE_LEFT_BUTTON",
+          "slotDir": "left",
+          "marker": {
+            "x": -40,
+            "y": 20
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m705-4406d-right",
+          "slotName": "SLOT_NAME_GESTURE_RIGHT_BUTTON",
+          "slotDir": "right",
+          "marker": {
+            "x": 130,
+            "y": 20
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m705-4406d-up",
+          "slotName": "SLOT_NAME_GESTURE_UP_BUTTON",
+          "slotDir": "up",
+          "marker": {
+            "x": 45,
+            "y": -28
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "m705-4406d-down",
+          "slotName": "SLOT_NAME_GESTURE_DOWN_BUTTON",
+          "slotDir": "down",
+          "marker": {
+            "x": 45,
+            "y": 72
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "slotId": "m705-4406d-click",
+          "slotName": "SLOT_NAME_GESTURE_CLICK_BUTTON",
+          "slotDir": "click",
+          "marker": {
+            "x": 15,
+            "y": 40
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "m705-4406d_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 52.8,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "x": -0.6,
+                "y": 6
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m705-4406d_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 1,
+            "y": 32
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 12
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m705-4406d_c91",
+          "slotName": "SLOT_NAME_LEFT_SCROLL_BUTTON",
+          "marker": {
+            "x": 44.5,
+            "y": 19
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 8,
+                "x": -1
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m705-4406d_c93",
+          "slotName": "SLOT_NAME_RIGHT_SCROLL_BUTTON",
+          "marker": {
+            "x": 62,
+            "y": 19.8
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 7.6,
+                "x": -1
+              },
+              "label": {
+                "x": -1,
+                "y": -1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m705-4406d_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 2,
+            "y": 44.5
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 15
+              },
+              "label": {
+                "x": -1,
+                "y": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "m705-4406d_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 52.6,
+            "y": 54
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m705-4406d_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 53.6,
+            "y": 19
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

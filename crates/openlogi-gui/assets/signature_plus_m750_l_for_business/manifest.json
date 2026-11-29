@@ -1,0 +1,80 @@
+{
+  "devices": [
+    {
+      "modelId": "2b03d",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "side_core.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "side_core.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "bottom_core.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03d_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "side_ext_1.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "side_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "bottom_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    }
+  ]
+}

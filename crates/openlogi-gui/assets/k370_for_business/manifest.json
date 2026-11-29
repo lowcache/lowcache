@@ -1,0 +1,67 @@
+{
+  "devices": [
+    {
+      "modelId": "2b37f",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "connectivity_indicator_bt",
+          "src": "connectivity_indicator_bt.png"
+        },
+        {
+          "key": "connectivity_indicator_bt_dark",
+          "src": "connectivity_indicator_bt_dark.png"
+        },
+        {
+          "key": "connectivity_indicator_bolt",
+          "src": "connectivity_indicator_bolt.png"
+        },
+        {
+          "key": "connectivity_indicator_bolt_dark",
+          "src": "connectivity_indicator_bolt_dark.png"
+        },
+        {
+          "key": "fn_key_indicator",
+          "src": "fn_key_indicator.png"
+        },
+        {
+          "key": "fn_key_indicator_dark",
+          "src": "fn_key_indicator_dark.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}

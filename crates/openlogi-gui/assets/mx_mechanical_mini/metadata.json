@@ -1,0 +1,377 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 5.7,
+        "configurationPanel": 6.2,
+        "borderRadius": 6
+      },
+      "assignments": [
+        {
+          "slotId": "mx-mechanical-mini-2b367_c226",
+          "slotName": "SLOT_NAME_BACKLIGHT_DOWN",
+          "marker": {
+            "x": 25.9,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c227",
+          "slotName": "SLOT_NAME_BACKLIGHT_UP",
+          "marker": {
+            "x": 32.12,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 38.25,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 44.4,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 50.5,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c284",
+          "slotName": "SLOT_NAME_MUTE_UNMUTE_AUDIO",
+          "marker": {
+            "x": 56.78,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 62.9,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c321",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 69.13,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 75.2,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 81.4,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 87.35,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c280",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 93.6,
+            "y": 25.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c281",
+          "slotName": "SLOT_NAME_END",
+          "marker": {
+            "x": 93.6,
+            "y": 39.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c282",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 93.6,
+            "y": 54
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c283",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "marker": {
+            "x": 93.6,
+            "y": 68.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 126,
+            "width": 90
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -8,
+          "left": 30
+        },
+        "hotSpot": {
+          "width": 88,
+          "height": 126,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 9,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "mx-mechanical-mini-2b367_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 7.6,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 13.8,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 19.8,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    },
+    {
+      "key": "device_Backlight_effect_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 5.7,
+        "configurationPanel": 6.2,
+        "borderRadius": 6
+      },
+      "assignments": [
+        {
+          "slotId": "mx-mechanical-mini-2b367_c226",
+          "slotName": "SLOT_NAME_BACKLIGHT_DOWN",
+          "marker": {
+            "x": 81.6,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "mx-mechanical-mini-2b367_c52",
+          "slotName": "SLOT_NAME_FUNCTION_KEY",
+          "marker": {
+            "x": 69.2,
+            "y": 83.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120,
+            "width": 86
+          }
+        }
+      ]
+    }
+  ]
+}

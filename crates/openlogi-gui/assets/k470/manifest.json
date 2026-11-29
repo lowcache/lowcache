@@ -1,0 +1,35 @@
+{
+  "devices": [
+    {
+      "modelId": "4075",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    }
+  ]
+}

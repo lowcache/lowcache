@@ -1,0 +1,23 @@
+{
+  "devices": [
+    {
+      "modelId": "g431",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

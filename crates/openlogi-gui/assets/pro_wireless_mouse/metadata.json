@@ -1,0 +1,203 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1388,
+        "height": 2791
+      },
+      "assignments": [
+        {
+          "slotId": "prowirelessmouse_g1_m1",
+          "marker": {
+            "x": 328,
+            "y": 681
+          },
+          "label": {
+            "x": -1200,
+            "y": 552
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g2_m1",
+          "marker": {
+            "x": 1060,
+            "y": 681
+          },
+          "label": {
+            "x": 2640,
+            "y": 552
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g3_m1",
+          "marker": {
+            "x": 694,
+            "y": 554
+          },
+          "label": {
+            "x": 694,
+            "y": -200
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g4_m1",
+          "marker": {
+            "x": 35,
+            "y": 1508
+          },
+          "label": {
+            "x": -1200,
+            "y": 1508
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g5_m1",
+          "marker": {
+            "x": 15,
+            "y": 1088
+          },
+          "label": {
+            "x": -1200,
+            "y": 1088
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g7_m1",
+          "marker": {
+            "x": 1353,
+            "y": 1508
+          },
+          "label": {
+            "x": 2640,
+            "y": 1508
+          }
+        },
+        {
+          "slotId": "prowirelessmouse_g8_m1",
+          "marker": {
+            "x": 1373,
+            "y": 1088
+          },
+          "label": {
+            "x": 2640,
+            "y": 1088
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 514,
+                    "y": 1926,
+                    "width": 360,
+                    "height": 360
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 644,
+                    "y": 1306,
+                    "width": 100,
+                    "height": 250
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "maskableZones": [
+        {
+          "id": "bottom_left",
+          "cover_image": {
+            "key": "cover_bottom_left",
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": 1388,
+              "height": 2791
+            }
+          }
+        },
+        {
+          "id": "bottom_right",
+          "cover_image": {
+            "key": "cover_bottom_right",
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": 1388,
+              "height": 2791
+            }
+          }
+        },
+        {
+          "id": "top_left",
+          "cover_image": {
+            "key": "cover_top_left",
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": 1388,
+              "height": 2791
+            }
+          }
+        },
+        {
+          "id": "top_right",
+          "cover_image": {
+            "key": "cover_top_right",
+            "position": {
+              "x": 0,
+              "y": 0,
+              "width": 1388,
+              "height": 2791
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_bottom",
+      "origin": {
+        "width": 1388,
+        "height": 2791
+      },
+      "assignments": [
+        {
+          "slotId": "prowirelessmouse_g6_m1",
+          "marker": {
+            "x": 320,
+            "y": 1289
+          },
+          "label": {
+            "x": -1200,
+            "y": 1289
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "width": 63500,
+    "height": 125000,
+    "depth": 40000
+  }
+}

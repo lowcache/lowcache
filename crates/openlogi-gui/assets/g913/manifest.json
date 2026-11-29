@@ -1,0 +1,56 @@
+{
+  "devices": [
+    {
+      "modelId": "g913",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g915",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "splash",
+      "src": "splash.json"
+    },
+    {
+      "key": "splash_image_2",
+      "src": "splash_image_2.png"
+    },
+    {
+      "key": "splash_image_3",
+      "src": "splash_image_3.gif"
+    },
+    {
+      "key": "splash_image_4",
+      "src": "splash_image_4.gif"
+    }
+  ]
+}

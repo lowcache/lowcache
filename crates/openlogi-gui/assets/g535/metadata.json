@@ -1,0 +1,24 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 3200,
+        "height": 3200
+      },
+      "assignments": [
+        {
+          "slotId": "g535_g1_m1",
+          "marker": {
+            "x": 2300,
+            "y": 2450
+          },
+          "label": {
+            "x": 4500,
+            "y": 3000
+          }
+        }
+      ]
+    }
+  ]
+}

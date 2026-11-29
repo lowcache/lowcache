@@ -1,0 +1,211 @@
+{
+  "devices": [
+    {
+      "modelId": "2b383",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_4.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext128",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext129",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext130",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b383_ext132",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_4.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "easy_switch_indicator_1",
+      "src": "easy_switch_indicator_1.png"
+    },
+    {
+      "key": "easy_switch_indicator_2",
+      "src": "easy_switch_indicator_2.png"
+    },
+    {
+      "key": "easy_switch_indicator_3",
+      "src": "easy_switch_indicator_3.png"
+    },
+    {
+      "key": "fn_key_f5",
+      "src": "fn_key_f5.png"
+    },
+    {
+      "key": "fn_key_dictation",
+      "src": "fn_key_dictation.png"
+    },
+    {
+      "key": "easy_switch_indicator_1_dark",
+      "src": "easy_switch_indicator_1_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_2_dark",
+      "src": "easy_switch_indicator_2_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_3_dark",
+      "src": "easy_switch_indicator_3_dark.png"
+    },
+    {
+      "key": "fn_key_f5_dark",
+      "src": "fn_key_f5_dark.png"
+    },
+    {
+      "key": "fn_key_dictation_dark",
+      "src": "fn_key_dictation_dark.png"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "devices": [
+    {
+      "modelId": "2b398",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b398_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b398_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit_2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b398_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit_3.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b398_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit_4.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b398_ext128",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "folio_kit",
+          "src": "folio_kit.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "folio_kit_ani",
+      "src": "folio_kit_ani.gif"
+    },
+    {
+      "key": "folio_setup_image",
+      "src": "folio_setup_image.png"
+    },
+    {
+      "key": "easy_switch_indicator_1",
+      "src": "easy_switch_indicator_1.png"
+    },
+    {
+      "key": "easy_switch_indicator_2",
+      "src": "easy_switch_indicator_2.png"
+    },
+    {
+      "key": "easy_switch_indicator_3",
+      "src": "easy_switch_indicator_3.png"
+    },
+    {
+      "key": "easy_switch_indicator_1_dark",
+      "src": "easy_switch_indicator_1_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_2_dark",
+      "src": "easy_switch_indicator_2_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_3_dark",
+      "src": "easy_switch_indicator_3_dark.png"
+    },
+    {
+      "key": "emoji_indicator",
+      "src": "emoji_indicator.png"
+    },
+    {
+      "key": "emoji_indicator_dark",
+      "src": "emoji_indicator_dark.png"
+    },
+    {
+      "key": "print_screen_indicator",
+      "src": "print_screen_indicator.png"
+    },
+    {
+      "key": "print_screen_indicator_dark",
+      "src": "print_screen_indicator_dark.png"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    }
+  ]
+}

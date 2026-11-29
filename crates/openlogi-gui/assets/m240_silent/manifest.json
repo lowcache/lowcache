@@ -1,0 +1,185 @@
+{
+  "devices": [
+    {
+      "modelId": "2b03a",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext4.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext5",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext5.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b03a_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "database_recommendation_slots",
+          "src": "recommendation_slots.json"
+        },
+        {
+          "key": "database_defaults_slots",
+          "src": "defaults_slot.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

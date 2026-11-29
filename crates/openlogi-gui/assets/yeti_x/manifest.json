@@ -1,0 +1,47 @@
+{
+  "devices": [
+    {
+      "modelId": "yeti_x",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "Front.png"
+        },
+        {
+          "key": "device_image_gain",
+          "src": "Front.png"
+        },
+        {
+          "key": "device_image_mode",
+          "src": "Front.png"
+        },
+        {
+          "key": "device_back",
+          "src": "Back.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "defaults_override",
+          "src": "defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "default_configurations.json"
+        },
+        {
+          "key": "device_presets",
+          "src": "device_presets.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

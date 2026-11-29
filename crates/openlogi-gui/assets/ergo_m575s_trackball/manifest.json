@@ -1,0 +1,139 @@
+{
+  "devices": [
+    {
+      "modelId": "2b041",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b041_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b041_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b041_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2b041_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_point_scroll_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    }
+  ]
+}

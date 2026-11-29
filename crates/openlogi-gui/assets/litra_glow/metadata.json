@@ -1,0 +1,48 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      }
+    },
+    {
+      "key": "device_light_adjustment_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "cameraViewPosition": {
+        "bottom": "-25vh",
+        "width": "250%",
+        "left": "-80%",
+        "height": "106%"
+      },
+      "assignments": [
+        {
+          "slotId": "litra-glow-8c900_illumination_light_settings",
+          "slotName": "SLOT_NAME_ILLUMINATION_SETTINGS",
+          "marker": {
+            "x": 57,
+            "y": 79
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "fontSize": "1.9vh"
+          },
+          "ledOverlayStyle": {
+            "width": "75.5%",
+            "height": "57%",
+            "top": "0",
+            "left": "12%",
+            "borderRadius": "20%"
+          }
+        }
+      ]
+    }
+  ]
+}

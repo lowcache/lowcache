@@ -1,0 +1,107 @@
+{
+  "devices": [
+    {
+      "modelId": "g733",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_black.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g733_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_white.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g733_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lilac.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_lilac.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g733_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_blue.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_blue.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g733_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_lol.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "battery",
+      "src": "battery_0ab5.xml"
+    },
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "defaults_override",
+      "src": "defaults_override.json"
+    },
+    {
+      "key": "splash",
+      "src": "splash.json"
+    },
+    {
+      "key": "splash_image_1",
+      "src": "splash_image_1.png"
+    },
+    {
+      "key": "splash_image_2",
+      "src": "splash_image_2.png"
+    },
+    {
+      "key": "splash_image_3",
+      "src": "splash_image_3.png"
+    },
+    {
+      "key": "splash_image_4",
+      "src": "splash_image_4.png"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

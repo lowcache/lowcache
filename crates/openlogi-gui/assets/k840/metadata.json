@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "deviceImageClass": "device_image_k840",
+      "assignments": [
+        {
+          "slotId": "k840-8c33b_c34",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 8.7,
+            "y": 23.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 9.2,
+            "minWidth": 3.3
+          }
+        },
+        {
+          "slotId": "k840-8c33b_c14",
+          "slotName": "SLOT_NAME_EMAIL",
+          "marker": {
+            "x": 13,
+            "y": 23.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 9.2,
+            "minWidth": 3.3
+          }
+        },
+        {
+          "slotId": "k840-8c33b_c62",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 17.3,
+            "y": 23.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 9.2,
+            "minWidth": 3.3
+          }
+        },
+        {
+          "slotId": "k840-8c33b_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 21.6,
+            "y": 23.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 9.2,
+            "minWidth": 3.3
+          }
+        },
+        {
+          "slotId": "k840-8c33b_c40",
+          "slotName": "SLOT_NAME_MEDIA",
+          "marker": {
+            "x": 28.7,
+            "y": 23.1
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 9.2,
+            "minWidth": 3.3
+          }
+        }
+      ]
+    }
+  ]
+}

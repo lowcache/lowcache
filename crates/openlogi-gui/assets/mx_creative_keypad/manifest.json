@@ -1,0 +1,120 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_osx_cc_keys.json",
+        "destination": "{backend_parent_dir}/card_presets/"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "8c354",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "cc_config_image",
+          "src": "cc_config_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "config_core.png"
+        },
+        {
+          "key": "device_brightness_image",
+          "src": "config_core.png"
+        },
+        {
+          "key": "confirm_image",
+          "src": "confirm.png"
+        },
+        {
+          "key": "device_onboard_image",
+          "src": "front_view_onboarding.png"
+        }
+      ]
+    },
+    {
+      "modelId": "8c354_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "cc_config_image",
+          "src": "cc_config_ext1.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "config_ext1.png"
+        },
+        {
+          "key": "device_brightness_image",
+          "src": "config_ext1.png"
+        },
+        {
+          "key": "confirm_image",
+          "src": "confirm_ext1.png"
+        },
+        {
+          "key": "device_onboard_image",
+          "src": "front_view_onboarding_ext1.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "available_card_tags_slot.json"
+    },
+    {
+      "key": "card_presets",
+      "src": "card_presets_osx_cc_keys.json"
+    },
+    {
+      "key": "adapts_to_app",
+      "src": "adapts_to_app.gif"
+    },
+    {
+      "key": "better_together",
+      "src": "better_together.gif"
+    },
+    {
+      "key": "multi_pages",
+      "src": "multi_pages.gif"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "onboardData.json"
+    },
+    {
+      "key": "trigger_info_image",
+      "src": "MacroTriggerConsoleInfo.png"
+    },
+    {
+      "key": "create_with_touch",
+      "src": "create_with_touch.gif"
+    },
+    {
+      "key": "image_metadata",
+      "src": "core_metadata.json"
+    },
+    {
+      "key": "error_image",
+      "src": "error.png"
+    }
+  ]
+}

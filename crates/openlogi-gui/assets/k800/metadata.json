@@ -1,0 +1,147 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "assignments": [
+        {
+          "slotId": "k800-4406e_c34",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 9.5,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c14",
+          "slotName": "SLOT_NAME_EMAIL",
+          "marker": {
+            "x": 13.8,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c62",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 18.1,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c8",
+          "slotName": "SLOT_NAME_SWITCH_APPLICATIONS",
+          "marker": {
+            "x": 22.4,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c64",
+          "slotName": "SLOT_NAME_SLEEP",
+          "marker": {
+            "x": 41.5,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c40",
+          "slotName": "SLOT_NAME_MEDIA",
+          "marker": {
+            "x": 47.8,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        },
+        {
+          "slotId": "k800-4406e_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 92.8,
+            "y": 16
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 65
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_Backlight_effect_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "assignments": [
+        {
+          "slotId": "k800-4406e_backlighting_settings",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 26,
+            "y": 13
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        }
+      ]
+    }
+  ]
+}

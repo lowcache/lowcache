@@ -1,0 +1,250 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 5.6,
+        "configurationPanel": 6.4
+      },
+      "assignments": [
+        {
+          "slotId": "tp-keyboard-2b371_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 27.84,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 34.3,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 40.7,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "marker": {
+            "x": 47.2,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 53.6,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "marker": {
+            "x": 60.1,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 66.5,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 73,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 79.5,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c284",
+          "slotName": "SLOT_NAME_MUTE_UNMUTE_AUDIO",
+          "marker": {
+            "x": 85.9,
+            "y": 6.85
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 81,
+            "borderRadiusInPixel": 8.8
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -8,
+          "left": 30
+        },
+        "hotSpot": {
+          "width": 105,
+          "height": 77,
+          "borderRadius": 8.8
+        },
+        "layoutHotspot": {
+          "height": 9,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "pop-keys-2b365_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 8.4,
+            "y": 7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 14.9,
+            "y": 7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "tp-keyboard-2b371_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 21.24,
+            "y": 7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      }
+    },
+    {
+      "key": "device_gesture_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "m720-triathlon-6b015-left",
+          "slotName": "SLOT_NAME_GESTURE_LEFT_BUTTON",
+          "slotDir": "left",
+          "marker": {
+            "x": -40,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015-right",
+          "slotName": "SLOT_NAME_GESTURE_RIGHT_BUTTON",
+          "slotDir": "right",
+          "marker": {
+            "x": 150,
+            "y": 30
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015-up",
+          "slotName": "SLOT_NAME_GESTURE_UP_BUTTON",
+          "slotDir": "up",
+          "marker": {
+            "x": 45,
+            "y": -23
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015-down",
+          "slotName": "SLOT_NAME_GESTURE_DOWN_BUTTON",
+          "slotDir": "down",
+          "marker": {
+            "x": 45,
+            "y": 72
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015-click",
+          "slotName": "SLOT_NAME_GESTURE_CLICK_BUTTON",
+          "slotDir": "click",
+          "marker": {
+            "x": 15,
+            "y": 40
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "assignments": [
+        {
+          "slotId": "m720-triathlon-6b015_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "rootName": "WHEEL_BUTTON",
+          "marker": {
+            "x": 66,
+            "y": 14
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 4
+              },
+              "label": {
+                "x": 1,
+                "y": 0
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_c208",
+          "slotName": "SLOT_NAME_GESTURE_BUTTON",
+          "rootName": "THUMB_BUTTON",
+          "marker": {
+            "x": 11,
+            "y": 51
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "rootName": "FORWARD_BUTTON",
+          "marker": {
+            "x": 23,
+            "y": 34
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 10
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "rootName": "BACK_BUTTON",
+          "marker": {
+            "x": 28,
+            "y": 55
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 23
+              },
+              "label": {
+                "x": -1,
+                "y": 1
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_c91",
+          "slotName": "SLOT_NAME_LEFT_SCROLL_BUTTON",
+          "rootName": "TILT_LEFT_BUTTON",
+          "marker": {
+            "x": 57,
+            "y": 19
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 8,
+                "x": 5
+              }
+            }
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_c93",
+          "slotName": "SLOT_NAME_RIGHT_SCROLL_BUTTON",
+          "rootName": "TILT_RIGHT_BUTTON",
+          "marker": {
+            "x": 73.5,
+            "y": 19
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 8,
+                "x": -5
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "assignments": [
+        {
+          "slotId": "m720-triathlon-6b015_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 78,
+            "y": 50
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "m720-triathlon-6b015_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 64.5,
+            "y": 14
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

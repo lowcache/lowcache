@@ -1,0 +1,187 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_virtual_device.json",
+        "destination": "{backend_parent_dir}/card_presets/"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "10000000",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "radial_start_image",
+          "src": "radial_start.png"
+        },
+        {
+          "key": "1_hovering",
+          "src": "1_hovering.gif"
+        },
+        {
+          "key": "2_analog_value_scroll",
+          "src": "2_analog_value_scroll.gif"
+        },
+        {
+          "key": "3_analog_module",
+          "src": "3_analog_module.gif"
+        },
+        {
+          "key": "4_precise_adjustments",
+          "src": "4_precise_adjustments.gif"
+        },
+        {
+          "key": "5_rm_profile_ai",
+          "src": "5_rm_profile_ai.png"
+        },
+        {
+          "key": "5_rm_profile_lr",
+          "src": "5_rm_profile_lr.png"
+        },
+        {
+          "key": "5_rm_profile_pr",
+          "src": "5_rm_profile_pr.png"
+        },
+        {
+          "key": "5_rm_profile_ps",
+          "src": "5_rm_profile_ps.png"
+        },
+        {
+          "key": "5_rm_profile_global",
+          "src": "5_rm_profile_global.png"
+        },
+        {
+          "key": "AI",
+          "src": "AI.png"
+        },
+        {
+          "key": "cc_config_image",
+          "src": "action_ring.png"
+        },
+        {
+          "key": "AssignmentOutline",
+          "src": "AssignmentOutline.svg"
+        },
+        {
+          "key": "Background",
+          "src": "Background.png"
+        },
+        {
+          "key": "BackgroundPS",
+          "src": "BackgroundPS.png"
+        },
+        {
+          "key": "Global",
+          "src": "Global.svg"
+        },
+        {
+          "key": "GlowClick",
+          "src": "GlowClick.svg"
+        },
+        {
+          "key": "LR",
+          "src": "LR.png"
+        },
+        {
+          "key": "Mouse",
+          "src": "Mouse.png"
+        },
+        {
+          "key": "MouseWithArrows",
+          "src": "MouseWithArrows.png"
+        },
+        {
+          "key": "PR",
+          "src": "PR.png"
+        },
+        {
+          "key": "PS",
+          "src": "PS.png"
+        },
+        {
+          "key": "show_action_ring",
+          "src": "show_action_ring.gif"
+        },
+        {
+          "key": "use_action_ring",
+          "src": "use_action_ring.gif"
+        },
+        {
+          "key": "adjust_action_ring",
+          "src": "adjust_action_ring.gif"
+        },
+        {
+          "key": "app_specific_actions",
+          "src": "app_specific_actions.gif"
+        },
+        {
+          "key": "better_together",
+          "src": "better_together.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "core_metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "lpsUiFeatureTour_actionsPanel",
+          "src": "lpsUiFeatureTour/actionsPanel.gif"
+        },
+        {
+          "key": "lpsUiFeatureTour_generalProfile",
+          "src": "lpsUiFeatureTour/generalProfile.gif"
+        },
+        {
+          "key": "lpsUiFeatureTour_allActions",
+          "src": "lpsUiFeatureTour/allActions.gif"
+        },
+        {
+          "key": "lpsUiFeatureTour_applicationProfiles",
+          "src": "lpsUiFeatureTour/applicationProfiles.gif"
+        },
+        {
+          "key": "lpsUiFeatureTour_marketplace",
+          "src": "lpsUiFeatureTour/marketplace.gif"
+        },
+        {
+          "key": "lpsUiFeatureTour_pluginActions",
+          "src": "lpsUiFeatureTour/pluginActions.gif"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "available_card_tags_slot.json"
+    },
+    {
+      "key": "card_presets",
+      "src": "card_presets_virtual_device.json"
+    },
+    {
+      "key": "trigger_info_image",
+      "src": "MacroTriggerRadialMenuInfo.png"
+    }
+  ]
+}

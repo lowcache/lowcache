@@ -1,0 +1,66 @@
+{
+  "devices": [
+    {
+      "modelId": "g913_tkl",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g913_tkl_white",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g915_tkl",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g915_tkl_white",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_white.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    }
+  ]
+}

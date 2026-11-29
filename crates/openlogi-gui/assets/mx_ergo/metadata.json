@@ -1,0 +1,260 @@
+{
+  "images": [
+    {
+      "key": "device_gesture_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "mx-ergo-6b01d-left",
+          "slotName": "SLOT_NAME_GESTURE_LEFT_BUTTON",
+          "slotDir": "left",
+          "marker": {
+            "x": -40,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d-right",
+          "slotName": "SLOT_NAME_GESTURE_RIGHT_BUTTON",
+          "slotDir": "right",
+          "marker": {
+            "x": 130,
+            "y": 30
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d-up",
+          "slotName": "SLOT_NAME_GESTURE_UP_BUTTON",
+          "slotDir": "up",
+          "marker": {
+            "x": 45,
+            "y": -10
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d-down",
+          "slotName": "SLOT_NAME_GESTURE_DOWN_BUTTON",
+          "slotDir": "down",
+          "marker": {
+            "x": 45,
+            "y": 72
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d-click",
+          "slotName": "SLOT_NAME_GESTURE_CLICK_BUTTON",
+          "slotDir": "click",
+          "marker": {
+            "x": 15,
+            "y": 40
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "mx-ergo-6b01d_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 53.3,
+            "y": 18.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 7.5
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginLeft": 7
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_c91",
+          "slotName": "SLOT_NAME_SCROLL_LEFT",
+          "marker": {
+            "x": 46.3,
+            "y": 18.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 7.5
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginTop": -10,
+            "marginLeft": 9.9
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_c93",
+          "slotName": "SLOT_NAME_SCROLL_RIGHT",
+          "marker": {
+            "x": 60.3,
+            "y": 18.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 7
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginTop": 10,
+            "marginLeft": 4.1
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_c86",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 27,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 5.5
+              },
+              "label": {
+                "x": 1,
+                "y": 0
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginTop": -2
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_c83",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 27.5,
+            "y": 23.5
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 9.5
+              },
+              "label": {
+                "x": 1,
+                "y": 0
+              }
+            }
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_c237",
+          "slotName": "SLOT_NAME_PRECISION_MODE_BUTTON",
+          "marker": {
+            "x": 24,
+            "y": 55
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "label": {
+                "x": -1,
+                "y": 1
+              },
+              "marker": {
+                "y": 20
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "mx-ergo-6b01d_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 12,
+            "y": 42
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "mx-ergo-6b01d_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 53,
+            "y": 19
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

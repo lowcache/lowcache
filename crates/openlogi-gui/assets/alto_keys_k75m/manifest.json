@@ -1,0 +1,177 @@
+{
+  "devices": [
+    {
+      "modelId": "2b396",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_image_ob",
+          "src": "front_ob.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b396_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_image_ob",
+          "src": "front_ob_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b396_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_image_ob",
+          "src": "front_ob_2.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "easy_switch_indicator_1",
+      "src": "easy_switch_indicator_1.png"
+    },
+    {
+      "key": "easy_switch_indicator_2",
+      "src": "easy_switch_indicator_2.png"
+    },
+    {
+      "key": "easy_switch_indicator_3",
+      "src": "easy_switch_indicator_3.png"
+    },
+    {
+      "key": "easy_switch_indicator_1_dark",
+      "src": "easy_switch_indicator_1_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_2_dark",
+      "src": "easy_switch_indicator_2_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_3_dark",
+      "src": "easy_switch_indicator_3_dark.png"
+    },
+    {
+      "key": "emoji_indicator",
+      "src": "emoji_indicator.png"
+    },
+    {
+      "key": "emoji_indicator_dark",
+      "src": "emoji_indicator_dark.png"
+    },
+    {
+      "key": "dictation_indicator",
+      "src": "dictation_indicator.png"
+    },
+    {
+      "key": "dictation_indicator_dark",
+      "src": "dictation_indicator_dark.png"
+    },
+    {
+      "key": "wenjie_ai_1",
+      "src": "wenjie_ai_1.png"
+    },
+    {
+      "key": "wenjie_ai_2",
+      "src": "wenjie_ai_2.png"
+    },
+    {
+      "key": "wenjie_ai_1_dark",
+      "src": "wenjie_ai_1_dark.png"
+    },
+    {
+      "key": "wenjie_ai_2_dark",
+      "src": "wenjie_ai_2_dark.png"
+    },
+    {
+      "key": "logi_ai_portal",
+      "src": "logi_ai_portal.png"
+    },
+    {
+      "key": "relax_time",
+      "src": "relax_time.png"
+    },
+    {
+      "key": "search_web",
+      "src": "search_web.png"
+    },
+    {
+      "key": "zoom_logo",
+      "src": "zoom_logo.png"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}

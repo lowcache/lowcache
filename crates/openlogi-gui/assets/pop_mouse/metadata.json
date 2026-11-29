@@ -1,0 +1,246 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_gesture_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "pop-mouse-2b030-left",
+          "slotName": "SLOT_NAME_GESTURE_LEFT_BUTTON",
+          "slotDir": "left",
+          "marker": {
+            "x": -60,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030-right",
+          "slotName": "SLOT_NAME_GESTURE_RIGHT_BUTTON",
+          "slotDir": "right",
+          "marker": {
+            "x": 160,
+            "y": 30
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030-up",
+          "slotName": "SLOT_NAME_GESTURE_UP_BUTTON",
+          "slotDir": "up",
+          "marker": {
+            "x": 45,
+            "y": -10
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030-down",
+          "slotName": "SLOT_NAME_GESTURE_DOWN_BUTTON",
+          "slotDir": "down",
+          "marker": {
+            "x": 45,
+            "y": 72
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030-click",
+          "slotName": "SLOT_NAME_GESTURE_CLICK_BUTTON",
+          "slotDir": "click",
+          "marker": {
+            "x": 15,
+            "y": 40
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "pop-mouse-2b030_c82",
+          "slotName": "SLOT_NAME_MIDDLE_BUTTON",
+          "marker": {
+            "x": 49.6,
+            "y": 23.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 50.9,
+            "y": 41.9
+          },
+          "label": {
+            "x": 0,
+            "y": 1
+          },
+          "styles": {
+            "width": 12,
+            "height": 12,
+            "minWidth": 12,
+            "minHeight": 12
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 16.9,
+                "x": 1.1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_scroll_image",
+      "origin": {
+        "width": 609,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "pop-mouse-2b030_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "marker": {
+            "x": 50,
+            "y": 60
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "pop-mouse-2b030_mouse_scroll_wheel_settings",
+          "slotName": "SLOT_NAME_SCROLL_WHEEL_SETTINGS",
+          "marker": {
+            "x": 51,
+            "y": 23.5
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": 2,
+          "left": 42
+        },
+        "hotSpot": {
+          "width": 30,
+          "height": 30,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "width": 11,
+          "height": 13,
+          "hotspotRadius": 84
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "pop-mouse-2b030_easy_switch_1",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 16,
+            "y": 40
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "pop-mouse-2b030_easy_switch_2",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 23.5,
+            "y": 38.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "pop-mouse-2b030_easy_switch_3",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 30.9,
+            "y": 40
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        },
+        {
+          "slotId": "pop-mouse-2b030_host_change",
+          "slotName": "SLOT_NAME_EASYSWITCH_HOST_CHANGE_BUTTON",
+          "marker": {
+            "x": 21.3,
+            "y": 44.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

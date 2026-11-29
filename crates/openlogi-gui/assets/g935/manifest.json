@@ -1,0 +1,44 @@
+{
+  "devices": [
+    {
+      "modelId": "g935",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "g933s",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_s.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "defaults_override",
+      "src": "defaults_override.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

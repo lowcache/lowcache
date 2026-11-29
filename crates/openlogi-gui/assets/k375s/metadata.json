@@ -1,0 +1,198 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4.7,
+        "configurationPanel": 5.2
+      },
+      "assignments": [
+        {
+          "slotId": "k375s-6b34c_c213",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 21.75,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 130
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c214",
+          "slotName": "SLOT_NAME_MENU",
+          "marker": {
+            "x": 26.75,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 130
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c189",
+          "slotName": "SLOT_NAME_BACK",
+          "marker": {
+            "x": 31.75,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 130
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c191",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 66.5,
+            "y": 19.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 135,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 71,
+            "y": 19.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 135,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 75.45,
+            "y": 19.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 135,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k375s-6b34c_c221",
+          "slotName": "SLOT_NAME_INPUT_LANGUAGE",
+          "marker": {
+            "x": 75.45,
+            "y": 33.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 135,
+            "width": 85
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -45,
+          "left": 27
+        },
+        "hotSpot": {
+          "width": 105,
+          "height": 130
+        },
+        "layoutHotspot": {
+          "height": 7,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "k375s-6b34c_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 7,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "k375s-6b34c_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 11.75,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "k375s-6b34c_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 16.75,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

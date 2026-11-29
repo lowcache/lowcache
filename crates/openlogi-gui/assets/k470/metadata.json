@@ -1,0 +1,93 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4,
+        "configurationPanel": 4,
+        "borderRadius": 6
+      },
+      "assignments": [
+        {
+          "slotId": "k470-4075_c34",
+          "slotName": "SLOT_NAME_HOME",
+          "slotShape": "squareEdge",
+          "marker": {
+            "x": 6.75,
+            "y": 14.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k470-4075_c14",
+          "slotName": "SLOT_NAME_EMAIL",
+          "slotShape": "squareEdge",
+          "marker": {
+            "x": 11,
+            "y": 14.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k470-4075_c62",
+          "slotName": "SLOT_NAME_SEARCH",
+          "slotShape": "squareEdge",
+          "marker": {
+            "x": 15.3,
+            "y": 14.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60,
+            "width": 85
+          }
+        },
+        {
+          "slotId": "k470-4075_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "slotShape": "squareEdge",
+          "marker": {
+            "x": 19.7,
+            "y": 14.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60,
+            "width": 85
+          }
+        }
+      ]
+    }
+  ]
+}

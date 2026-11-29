@@ -1,0 +1,43 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1280,
+        "height": 800
+      }
+    },
+    {
+      "key": "device_camera_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "deviceImageClass": "device_image_camera",
+      "defaultPresetsNamesPerTab": [
+        "WEBCAM_PRESETS_EXPOSURE_DEFAULT",
+        "WEBCAM_PRESETS_IMAGE_DEFAULT",
+        "WEBCAM_PRESETS_CROP_DEFAULT",
+        "WEBCAM_PRESETS_FOCUS_DEFAULT"
+      ],
+      "presetIconColors": [
+        {
+          "WEBCAM_PRESETS_IMAGE_BW": "rgb(57, 57, 57)"
+        },
+        {
+          "WEBCAM_PRESETS_IMAGE_WARMER": "rgb(227, 200, 145)"
+        },
+        {
+          "WEBCAM_PRESETS_IMAGE_COOLER": "rgb(174, 208, 218)"
+        }
+      ],
+      "assignments": [
+        {
+          "slotId": "c930s-091b_webcam_camera_settings",
+          "slotName": "SLOT_NAME_WEBCAM_CAMERA_SETTINGS",
+          "disableAssignmentClick": true
+        }
+      ]
+    }
+  ]
+}

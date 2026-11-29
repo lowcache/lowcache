@@ -1,0 +1,249 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 6.1,
+        "configurationPanel": 6.7
+      },
+      "assignments": [
+        {
+          "slotId": "flip-folio-2b399_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 28.7,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 35.32,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 42,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 48.65,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 55.3,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 62,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c321",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 68.65,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 75.3,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 81.99,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 9
+          }
+        },
+        {
+          "slotId": "flip-folio-2b399_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 88.6,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -8,
+          "left": 30
+        },
+        "hotSpot": {
+          "height": 79,
+          "borderRadius": 9
+        },
+        "layoutHotspot": {
+          "height": 6,
+          "hotspotRadius": 9
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "flip-folio-2b399_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 8.75,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "flip-folio-2b399_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 15.4,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "flip-folio-2b399_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 22.03,
+            "y": 4.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

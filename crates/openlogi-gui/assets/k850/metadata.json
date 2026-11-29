@@ -1,0 +1,206 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4.9,
+        "configurationPanel": 5.2,
+        "borderRadius": 6
+      },
+      "assignments": [
+        {
+          "slotId": "k850-6b34d_c213",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 6,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c214",
+          "slotName": "SLOT_NAME_MENU",
+          "marker": {
+            "x": 11,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c189",
+          "slotName": "SLOT_NAME_BACK",
+          "marker": {
+            "x": 16,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 21,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c194",
+          "slotName": "SLOT_NAME_LOCK",
+          "marker": {
+            "x": 56.4,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c221",
+          "slotName": "SLOT_NAME_INPUT_LANGUAGE",
+          "marker": {
+            "x": 61.4,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          }
+        },
+        {
+          "slotId": "k850-6b34d_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 75.8,
+            "y": 19.2
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "isNotSupportedForMac": true,
+          "styles": {
+            "height": 84
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -2,
+          "left": 9
+        },
+        "hotSpot": {
+          "width": 90,
+          "height": 61,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 7,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "k850-6b34d_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 67.2,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "k850-6b34d_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 71.6,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "k850-6b34d_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 76,
+            "y": 11.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 61
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "devices": [
+    {
+      "modelId": "pro_wireless_mouse",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_black.png"
+        },
+        {
+          "key": "device_bottom",
+          "src": "bottom.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "cover_bottom_left",
+          "src": "cover_bottom_left_black.png"
+        },
+        {
+          "key": "cover_bottom_right",
+          "src": "cover_bottom_right_black.png"
+        },
+        {
+          "key": "cover_top_left",
+          "src": "cover_top_left_black.png"
+        },
+        {
+          "key": "cover_top_right",
+          "src": "cover_top_right_black.png"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_wireless_mouse_ext15",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_shroud.png"
+        },
+        {
+          "key": "device_bottom",
+          "src": "bottom.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "cover_bottom_left",
+          "src": "cover_bottom_left_shroud.png"
+        },
+        {
+          "key": "cover_bottom_right",
+          "src": "cover_bottom_right_shroud.png"
+        },
+        {
+          "key": "cover_top_left",
+          "src": "cover_top_left_shroud.png"
+        },
+        {
+          "key": "cover_top_right",
+          "src": "cover_top_right_shroud.png"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_wireless_mouse_ext16",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "device_bottom",
+          "src": "bottom.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "cover_bottom_left",
+          "src": "cover_bottom_left_lol.png"
+        },
+        {
+          "key": "cover_bottom_right",
+          "src": "cover_bottom_right_lol.png"
+        },
+        {
+          "key": "cover_top_left",
+          "src": "cover_top_left_lol.png"
+        },
+        {
+          "key": "cover_top_right",
+          "src": "cover_top_right_lol.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

@@ -253,7 +253,7 @@ REPOS = [
     ("LC-101", "volnixos", "NixOS workstation — tmpfs root, impermanence, secure boot", "nix"),
     ("LC-102", "mcp-box", "Isolated Linux containers built for MCP servers", "shell"),
     ("LC-103", "memd", "Project memory for coding agents", "python"),
-    ("LC-104", "volinit", "Shell-init sysinfo fetch with custom ASCII artwork", "nim"),
+    ("LC-104", "rubberbandbox", "Applied physics within an Agent Security Sandbox.", "python"),
     ("LC-105", "noctalia-claude-plugin", "Claude Code plugin for the Noctalia desktop shell", "ts"),
 ]
 

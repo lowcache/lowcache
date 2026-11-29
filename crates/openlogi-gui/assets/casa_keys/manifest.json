@@ -1,0 +1,277 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_tp_keyboard.json",
+        "destination": "{backend_parent_dir}/card_presets/"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "2b371",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "emoji_indicator",
+          "src": "emoji_indicator.png"
+        },
+        {
+          "key": "emoji_indicator_dark",
+          "src": "emoji_indicator_dark.png"
+        },
+        {
+          "key": "dictation_indicator",
+          "src": "dictation_indicator.png"
+        },
+        {
+          "key": "dictation_indicator_dark",
+          "src": "dictation_indicator_dark.png"
+        },
+        {
+          "key": "mute_unmute_indicator",
+          "src": "mute_unmute_indicator.png"
+        },
+        {
+          "key": "mute_unmute_indicator_dark",
+          "src": "mute_unmute_indicator_dark.png"
+        },
+        {
+          "key": "print_screen_indicator",
+          "src": "print_screen_indicator.png"
+        },
+        {
+          "key": "print_screen_indicator_dark",
+          "src": "print_screen_indicator_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "voice_dictation",
+          "src": "voice_dictation.png"
+        },
+        {
+          "key": "voice_dictation_dark",
+          "src": "voice_dictation_dark.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b371_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit_ext_1.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "emoji_indicator",
+          "src": "emoji_indicator.png"
+        },
+        {
+          "key": "emoji_indicator_dark",
+          "src": "emoji_indicator_dark.png"
+        },
+        {
+          "key": "dictation_indicator",
+          "src": "dictation_indicator.png"
+        },
+        {
+          "key": "dictation_indicator_dark",
+          "src": "dictation_indicator_dark.png"
+        },
+        {
+          "key": "mute_unmute_indicator",
+          "src": "mute_unmute_indicator.png"
+        },
+        {
+          "key": "mute_unmute_indicator_dark",
+          "src": "mute_unmute_indicator_dark.png"
+        },
+        {
+          "key": "print_screen_indicator",
+          "src": "print_screen_indicator.png"
+        },
+        {
+          "key": "print_screen_indicator_dark",
+          "src": "print_screen_indicator_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "voice_dictation",
+          "src": "voice_dictation.png"
+        },
+        {
+          "key": "voice_dictation_dark",
+          "src": "voice_dictation_dark.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b371_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit_ext_2.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "emoji_indicator",
+          "src": "emoji_indicator.png"
+        },
+        {
+          "key": "emoji_indicator_dark",
+          "src": "emoji_indicator_dark.png"
+        },
+        {
+          "key": "dictation_indicator",
+          "src": "dictation_indicator.png"
+        },
+        {
+          "key": "dictation_indicator_dark",
+          "src": "dictation_indicator_dark.png"
+        },
+        {
+          "key": "mute_unmute_indicator",
+          "src": "mute_unmute_indicator.png"
+        },
+        {
+          "key": "mute_unmute_indicator_dark",
+          "src": "mute_unmute_indicator_dark.png"
+        },
+        {
+          "key": "print_screen_indicator",
+          "src": "print_screen_indicator.png"
+        },
+        {
+          "key": "print_screen_indicator_dark",
+          "src": "print_screen_indicator_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "voice_dictation",
+          "src": "voice_dictation.png"
+        },
+        {
+          "key": "voice_dictation_dark",
+          "src": "voice_dictation_dark.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "card_presets",
+      "src": "card_presets_tp_keyboard.json"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      },
+      "assignments": [
+        {
+          "slotId": "g303_g1_m1",
+          "marker": {
+            "x": 366,
+            "y": 913
+          },
+          "label": {
+            "x": -1400,
+            "y": 913
+          }
+        },
+        {
+          "slotId": "g303_g2_m1",
+          "marker": {
+            "x": 1092,
+            "y": 913
+          },
+          "label": {
+            "x": 2840,
+            "y": 913
+          }
+        },
+        {
+          "slotId": "g303_g3_m1",
+          "marker": {
+            "x": 722,
+            "y": 946
+          },
+          "label": {
+            "x": 722,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "g303_g4_m1",
+          "marker": {
+            "x": 59,
+            "y": 1702
+          },
+          "label": {
+            "x": -1400,
+            "y": 1702
+          }
+        },
+        {
+          "slotId": "g303_g5_m1",
+          "marker": {
+            "x": 84,
+            "y": 1341
+          },
+          "label": {
+            "x": -1400,
+            "y": 1341
+          }
+        },
+        {
+          "slotId": "g303_g6_m1",
+          "marker": {
+            "x": 716,
+            "y": 1411
+          },
+          "label": {
+            "x": 2840,
+            "y": 1411
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 547.2,
+                    "y": 2249,
+                    "width": 379.5,
+                    "height": 395.5
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_side",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      },
+      "zones": [
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "polygon",
+                  "points": "445.7 1541.2 995.1 1866.5 1031.1 2222.5 895.1 2530.5 635.1 2689.7 365.3 2516.5 365.3 1934.5 445.7 1541.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "width": 65024,
+    "height": 114300,
+    "depth": 36830
+  }
+}

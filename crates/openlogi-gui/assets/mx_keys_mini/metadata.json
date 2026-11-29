@@ -1,0 +1,243 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 5.9,
+        "configurationPanel": 6.5,
+        "borderRadius": 6.5
+      },
+      "assignments": [
+        {
+          "slotId": "mx-keys-mini-2b369_c226",
+          "slotName": "SLOT_NAME_BACKLIGHT_DOWN",
+          "rootName": "F4_KEY",
+          "marker": {
+            "x": 27.9,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c227",
+          "slotName": "SLOT_NAME_BACKLIGHT_UP",
+          "rootName": "F5_KEY",
+          "marker": {
+            "x": 34.3,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "rootName": "F6_KEY",
+          "marker": {
+            "x": 40.75,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "rootName": "F7_KEY",
+          "marker": {
+            "x": 47.1,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "rootName": "F8_KEY",
+          "marker": {
+            "x": 53.5,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c284",
+          "slotName": "SLOT_NAME_MUTE_UNMUTE_AUDIO",
+          "rootName": "F9_KEY",
+          "marker": {
+            "x": 59.9,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "rootName": "F10_KEY",
+          "marker": {
+            "x": 66.3,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "rootName": "F11_KEY",
+          "marker": {
+            "x": 72.7,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "rootName": "F12_KEY",
+          "marker": {
+            "x": 79.1,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "rootName": "INS_KEY",
+          "marker": {
+            "x": 85.5,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_Backlight_effect_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "assignments": [
+        {
+          "slotId": "mx-keys-mini-2b369_backlighting_settings",
+          "slotName": "SLOT_NAME_BACKLIGHT_DOWN",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 34.4,
+            "y": 13
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -2,
+          "left": 30
+        },
+        "hotSpot": {
+          "width": 100,
+          "height": 100,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 9,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "mx-keys-mini-2b369_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 8.65,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 15.0,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "mx-keys-mini-2b369_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 21.4,
+            "y": 13.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

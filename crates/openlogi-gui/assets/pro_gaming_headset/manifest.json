@@ -1,0 +1,116 @@
+{
+  "devices": [
+    {
+      "modelId": "pro_gaming_headset",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_headset_default_configurations.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_71_gaming_headset",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "defaults_override",
+          "src": "pro_x_headset_defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_x_gaming_headset_default_configurations.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_71_gaming_wireless_headset",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "battery",
+          "src": "pro_x_wireless_headset_battery.xml"
+        },
+        {
+          "key": "defaults_override",
+          "src": "pro_x_wireless_headset_defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_x_wireless_gaming_headset_default_configurations.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_71_gaming_wireless_shroud_headset",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_shroud.png"
+        },
+        {
+          "key": "battery",
+          "src": "pro_x_wireless_headset_battery.xml"
+        },
+        {
+          "key": "defaults_override",
+          "src": "pro_x_wireless_headset_defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_x_wireless_gaming_headset_default_configurations.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_71_gaming_headset_lol",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_lol.png"
+        },
+        {
+          "key": "defaults_override",
+          "src": "pro_x_headset_defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_x_gaming_headset_default_configurations.json"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_71_gaming_headset_se",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "defaults_override",
+          "src": "pro_x_headset_defaults_override.json"
+        },
+        {
+          "key": "default_configurations",
+          "src": "pro_x_gaming_headset_default_configurations.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

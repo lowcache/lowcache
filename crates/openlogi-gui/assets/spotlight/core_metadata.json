@@ -1,0 +1,135 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "spotlight-6b503_c216",
+          "slotName": "POINTER_BUTTON",
+          "rootName": "POINTER_BUTTON",
+          "isMacrosDisabled": true,
+          "marker": {
+            "x": 21,
+            "y": 11.5
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 4,
+                "x": 2
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginRight": -1
+          }
+        },
+        {
+          "slotId": "spotlight-6b503_c218",
+          "slotName": "SLOT_NAME_NEXT_BUTTON",
+          "rootName": "HOLD_NEXT_BUTTON",
+          "marker": {
+            "x": 79,
+            "y": 26
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 4,
+                "x": 2
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginLeft": -1
+          }
+        },
+        {
+          "slotId": "spotlight-6b503_c220",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "rootName": "HOLD_BACK_BUTTON",
+          "marker": {
+            "x": 21,
+            "y": 41.4
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "gesture": {
+              "marker": {
+                "y": 4,
+                "x": 2
+              }
+            }
+          },
+          "assignmentButtonStyles": {
+            "marginRight": -1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_timer_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "spotlight-6b503_presentation_timer_settings",
+          "slotName": "SLOT_NAME_TIMER",
+          "marker": {
+            "x": 42,
+            "y": 54
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_vibration_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "spotlight-6b503_presenter_settings",
+          "slotName": "SLOT_NAME_VIBRATION",
+          "marker": {
+            "x": 41,
+            "y": 54
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

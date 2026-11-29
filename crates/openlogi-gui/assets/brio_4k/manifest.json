@@ -1,0 +1,40 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_brio4k.json",
+        "destination": "{card_presets_dir}"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "086b",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}
+

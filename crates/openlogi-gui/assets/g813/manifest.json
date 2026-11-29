@@ -1,0 +1,62 @@
+{
+  "devices": [
+    {
+      "modelId": "g813",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g815",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g815_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "4a8934ff-dcec-451b-b24a-8e7d52ce43f0"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g813_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "4a8934ff-dcec-451b-b24a-8e7d52ce43f0"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

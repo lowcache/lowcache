@@ -1,0 +1,139 @@
+{
+  "devices": [
+    {
+      "modelId": "6b350",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_crown_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "fn_key_f5",
+          "src": "fn_key_f5.png"
+        },
+        {
+          "key": "fn_key_backlight",
+          "src": "fn_key_backlight.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "fn_key_f5_dark",
+          "src": "fn_key_f5_dark.png"
+        },
+        {
+          "key": "fn_key_backlight_dark",
+          "src": "fn_key_backlight_dark.png"
+        },
+        {
+          "key": "fn_key_f2",
+          "src": "fn_key_f2.png"
+        },
+        {
+          "key": "fn_key_f2_dark",
+          "src": "fn_key_f2_dark.png"
+        },
+        {
+          "key": "fn_key_brightness",
+          "src": "fn_key_brightness.png"
+        },
+        {
+          "key": "fn_key_brightness_dark",
+          "src": "fn_key_brightness_dark.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "actions_ring_launch",
+          "src": "actions_ring_launch.gif"
+        },
+        {
+          "key": "actions_ring_launch_dark",
+          "src": "actions_ring_launch_dark.gif"
+        },
+        {
+          "key": "actions_ring_launch_action",
+          "src": "actions_ring_launch_action.gif"
+        },
+        {
+          "key": "actions_ring_launch_action_dark",
+          "src": "actions_ring_launch_action_dark.gif"
+        },
+        {
+          "key": "actions_ring_customization",
+          "src": "actions_ring_customization.gif"
+        },
+        {
+          "key": "actions_ring_customization_dark",
+          "src": "actions_ring_customization_dark.gif"
+        },
+        {
+          "key": "actions_ring_configure_apps",
+          "src": "actions_ring_configure_apps.gif"
+        },
+        {
+          "key": "actions_ring_configure_apps_dark",
+          "src": "actions_ring_configure_apps_dark.gif"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    }
+  ]
+}

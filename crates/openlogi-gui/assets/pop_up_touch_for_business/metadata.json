@@ -1,0 +1,308 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 365,
+        "height": 351
+      }
+    },
+    {
+      "key": "device_point_click_image",
+      "assignments": [
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_mouse_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 33
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_settings",
+          "slotName": "SLOT_NAME_TAP_TO_CLICK",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 50
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_settings",
+          "slotName": "SLOT_NAME_SECONDARY_CLICK",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 67
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_LOOK_UP_DATA_DETECTORS",
+          "marker": {
+            "x": 33,
+            "y": 50
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_scroll_zoom_image",
+      "assignments": [
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_ROTATE",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 33
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_ZOOM",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 50
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_SMART_ZOOM",
+          "slotDir": "right",
+          "marker": {
+            "x": 70,
+            "y": 67
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_settings",
+          "slotName": "SLOT_NAME_SCROLL",
+          "slotDir": "right",
+          "marker": {
+            "x": 34,
+            "y": 37
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_settings",
+          "slotName": "SLOT_NAME_DRAG_DROP",
+          "slotDir": "right",
+          "marker": {
+            "x": 34,
+            "y": 60
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_gesture_image",
+      "assignments": [
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 70,
+            "y": 25
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_APP_EXPOSE",
+          "marker": {
+            "x": 70,
+            "y": 42
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_NOTIFICATION_CENTER",
+          "marker": {
+            "x": 32,
+            "y": 33
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_SWIPE_BETWEEN_PAGES",
+          "marker": {
+            "x": 32,
+            "y": 50
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_SWIPE_BETWEEN_DESKTOPS",
+          "marker": {
+            "x": 32,
+            "y": 67
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_LAUNCHPAD",
+          "marker": {
+            "x": 70,
+            "y": 59
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_action_gesture_map",
+          "slotName": "SLOT_NAME_SHOW_DESKTOP",
+          "marker": {
+            "x": 70,
+            "y": 76
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 670,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": 2,
+          "left": 40,
+          "width": 300
+        },
+        "hotSpot": {
+          "width": 30,
+          "height": 30,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "width": 11,
+          "height": 12,
+          "hotspotRadius": 24
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_easy_switch_1",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 21.2,
+            "y": 31.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_easy_switch_2",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 22.5,
+            "y": 36.2
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_easy_switch_3",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 21.2,
+            "y": 40.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        },
+        {
+          "slotId": "touchpad-tp-for-business-2bb01_touchpad_host_change",
+          "slotName": "SLOT_NAME_EASYSWITCH_HOST_CHANGE_BUTTON",
+          "marker": {
+            "x": 16.9,
+            "y": 34.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "devices": [
+    {
+      "modelId": "2b365",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_1.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_2.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_3.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_3.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_4.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_4.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_4.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext5",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_5.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_5.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_5.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_5.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_5.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext128",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext129",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_1.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b365_ext130",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_1",
+          "src": "easy_switch_indicator_1.png"
+        },
+        {
+          "key": "easy_switch_indicator_2",
+          "src": "easy_switch_indicator_2.png"
+        },
+        {
+          "key": "easy_switch_indicator_3",
+          "src": "easy_switch_indicator_3.png"
+        },
+        {
+          "key": "easy_switch_indicator_1_dark",
+          "src": "easy_switch_indicator_1_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_2_dark",
+          "src": "easy_switch_indicator_2_dark.png"
+        },
+        {
+          "key": "easy_switch_indicator_3_dark",
+          "src": "easy_switch_indicator_3_dark.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "emojis_group",
+          "src": "emojis_group_ext_2.png"
+        },
+        {
+          "key": "emojis_group_dark",
+          "src": "emojis_group_ext_2.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

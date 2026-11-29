@@ -1,0 +1,251 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 6.2,
+        "configurationPanel": 6.7
+      },
+      "assignments": [
+        {
+          "slotId": "keys-to-go-2-2b38d_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 29.6,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 36.4,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 43.4,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 50.4,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 57.4,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c321",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 64.3,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 71.3,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 78.3,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 85.2,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c285",
+          "slotName": "SLOT_NAME_DO_NOT_DISTURB",
+          "marker": {
+            "x": 92.2,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 79,
+            "borderRadiusInPixel": 12.5
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -8,
+          "left": 30
+        },
+        "hotSpot": {
+          "width": 101,
+          "height": 78,
+          "borderRadius": 12.5
+        },
+        "layoutHotspot": {
+          "height": 6,
+          "hotspotRadius": 12.5
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "keys-to-go-2-2b38d_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 8.6,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 15.56,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "keys-to-go-2-2b38d_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 22.56,
+            "y": 7.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,597 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_tp.json",
+        "destination": "{backend_parent_dir}/card_presets/"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "2bb00",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "back.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "scroll-up-tp_ani",
+          "src": "scroll-up-tp_ani.gif"
+        },
+        {
+          "key": "pinch-tp_ani",
+          "src": "pinch-tp_ani.gif"
+        },
+        {
+          "key": "swipe-tp_ani",
+          "src": "swipe-tp_ani.gif"
+        },
+        {
+          "key": "scroll-up-tp_ani_dark",
+          "src": "scroll-up-tp_ani_dark.gif"
+        },
+        {
+          "key": "pinch-tp_ani_dark",
+          "src": "pinch-tp_ani_dark.gif"
+        },
+        {
+          "key": "swipe-tp_ani_dark",
+          "src": "swipe-tp_ani_dark.gif"
+        },
+        {
+          "key": "device_point_click_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_scroll_zoom_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_gesture_image",
+          "src": "front.png"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "tp_tap_click",
+          "src": "tp_tap_click.gif"
+        },
+        {
+          "key": "tp_lookup_3fingers",
+          "src": "tp_lookup_3fingers.gif"
+        },
+        {
+          "key": "tp_drag_1finger",
+          "src": "tp_drag_1finger.gif"
+        },
+        {
+          "key": "tp_drag_3finger",
+          "src": "tp_drag_3finger.gif"
+        },
+        {
+          "key": "tp_drag_double_tap",
+          "src": "tp_drag_double_tap.gif"
+        },
+        {
+          "key": "tp_scroll_natural",
+          "src": "tp_scroll_natural.gif"
+        },
+        {
+          "key": "tp_scroll_standard",
+          "src": "tp_scroll_standard.gif"
+        },
+        {
+          "key": "tp_app_expose_3fingers",
+          "src": "tp_app_expose_3fingers.gif"
+        },
+        {
+          "key": "tp_app_expose_4fingers",
+          "src": "tp_app_expose_4fingers.gif"
+        },
+        {
+          "key": "tp_launchpad",
+          "src": "tp_launchpad.gif"
+        },
+        {
+          "key": "tp_mission_control_3fingers",
+          "src": "tp_mission_control_3fingers.gif"
+        },
+        {
+          "key": "tp_mission_control_4fingers",
+          "src": "tp_mission_control_4fingers.gif"
+        },
+        {
+          "key": "tp_notification_center",
+          "src": "tp_notification_center.gif"
+        },
+        {
+          "key": "tp_show_desktop",
+          "src": "tp_show_desktop.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers",
+          "src": "tp_swipe_2fingers.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers_reverse",
+          "src": "tp_swipe_2fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_3fingers",
+          "src": "tp_swipe_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers",
+          "src": "tp_swipe_fullscreen_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers_reverse",
+          "src": "tp_swipe_fullscreen_3fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers",
+          "src": "tp_swipe_fullscreen_4fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers_reverse",
+          "src": "tp_swipe_fullscreen_4fingers_reverse.gif"
+        },
+        {
+          "key": "tp_rotate",
+          "src": "tp_rotate.gif"
+        },
+        {
+          "key": "tp_click_2fingers",
+          "src": "tp_click_2fingers.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_right",
+          "src": "tp_click_1finger_bottom_right.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_left",
+          "src": "tp_click_1finger_bottom_left.gif"
+        },
+        {
+          "key": "tp_tap_2fingers",
+          "src": "tp_tap_2fingers.gif"
+        },
+        {
+          "key": "tp_smart_zoom",
+          "src": "tp_smart_zoom.gif"
+        },
+        {
+          "key": "tp_zoom",
+          "src": "tp_zoom.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2bb00_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "back_ext_1.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit_ext_1.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "scroll-up-tp_ani",
+          "src": "scroll-up-tp_ani_ext_1.gif"
+        },
+        {
+          "key": "pinch-tp_ani",
+          "src": "pinch-tp_ani_ext_1.gif"
+        },
+        {
+          "key": "swipe-tp_ani",
+          "src": "swipe-tp_ani_ext_1.gif"
+        },
+        {
+          "key": "scroll-up-tp_ani_dark",
+          "src": "scroll-up-tp_ani_ext_1_dark.gif"
+        },
+        {
+          "key": "pinch-tp_ani_dark",
+          "src": "pinch-tp_ani_ext_1_dark.gif"
+        },
+        {
+          "key": "swipe-tp_ani_dark",
+          "src": "swipe-tp_ani_ext_1_dark.gif"
+        },
+        {
+          "key": "device_point_click_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_scroll_zoom_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_gesture_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "tp_tap_click",
+          "src": "tp_tap_click.gif"
+        },
+        {
+          "key": "tp_lookup_3fingers",
+          "src": "tp_lookup_3fingers.gif"
+        },
+        {
+          "key": "tp_drag_1finger",
+          "src": "tp_drag_1finger.gif"
+        },
+        {
+          "key": "tp_drag_double_tap",
+          "src": "tp_drag_double_tap.gif"
+        },
+        {
+          "key": "tp_drag_3finger",
+          "src": "tp_drag_3finger.gif"
+        },
+        {
+          "key": "tp_scroll_natural",
+          "src": "tp_scroll_natural.gif"
+        },
+        {
+          "key": "tp_scroll_standard",
+          "src": "tp_scroll_standard.gif"
+        },
+        {
+          "key": "tp_app_expose_3fingers",
+          "src": "tp_app_expose_3fingers.gif"
+        },
+        {
+          "key": "tp_app_expose_4fingers",
+          "src": "tp_app_expose_4fingers.gif"
+        },
+        {
+          "key": "tp_launchpad",
+          "src": "tp_launchpad.gif"
+        },
+        {
+          "key": "tp_mission_control_3fingers",
+          "src": "tp_mission_control_3fingers.gif"
+        },
+        {
+          "key": "tp_mission_control_4fingers",
+          "src": "tp_mission_control_4fingers.gif"
+        },
+        {
+          "key": "tp_notification_center",
+          "src": "tp_notification_center.gif"
+        },
+        {
+          "key": "tp_show_desktop",
+          "src": "tp_show_desktop.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers",
+          "src": "tp_swipe_2fingers.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers_reverse",
+          "src": "tp_swipe_2fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_3fingers",
+          "src": "tp_swipe_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers",
+          "src": "tp_swipe_fullscreen_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers_reverse",
+          "src": "tp_swipe_fullscreen_3fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers",
+          "src": "tp_swipe_fullscreen_4fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers_reverse",
+          "src": "tp_swipe_fullscreen_4fingers_reverse.gif"
+        },
+        {
+          "key": "tp_click_2fingers",
+          "src": "tp_click_2fingers.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_right",
+          "src": "tp_click_1finger_bottom_right.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_left",
+          "src": "tp_click_1finger_bottom_left.gif"
+        },
+        {
+          "key": "tp_tap_2fingers",
+          "src": "tp_tap_2fingers.gif"
+        },
+        {
+          "key": "tp_rotate",
+          "src": "tp_rotate.gif"
+        },
+        {
+          "key": "tp_smart_zoom",
+          "src": "tp_smart_zoom.gif"
+        },
+        {
+          "key": "tp_zoom",
+          "src": "tp_zoom.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "2bb00_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "back_ext_2.png"
+        },
+        {
+          "key": "device_kit_image",
+          "src": "tp_kit_ext_2.png"
+        },
+        {
+          "key": "device_kit_image1",
+          "src": "tp_kit1.png"
+        },
+        {
+          "key": "device_kit_image2",
+          "src": "tp_kit2.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "usb_cable.png"
+        },
+        {
+          "key": "scroll-up-tp_ani",
+          "src": "scroll-up-tp_ani_ext_2.gif"
+        },
+        {
+          "key": "pinch-tp_ani",
+          "src": "pinch-tp_ani_ext_2.gif"
+        },
+        {
+          "key": "swipe-tp_ani",
+          "src": "swipe-tp_ani_ext_2.gif"
+        },
+        {
+          "key": "scroll-up-tp_ani_dark",
+          "src": "scroll-up-tp_ani_ext_2_dark.gif"
+        },
+        {
+          "key": "pinch-tp_ani_dark",
+          "src": "pinch-tp_ani_ext_2_dark.gif"
+        },
+        {
+          "key": "swipe-tp_ani_dark",
+          "src": "swipe-tp_ani_ext_2_dark.gif"
+        },
+        {
+          "key": "device_point_click_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_scroll_zoom_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "device_gesture_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "illus-tp",
+          "src": "illus-tp.png"
+        },
+        {
+          "key": "tp_tap_click",
+          "src": "tp_tap_click.gif"
+        },
+        {
+          "key": "tp_lookup_3fingers",
+          "src": "tp_lookup_3fingers.gif"
+        },
+        {
+          "key": "tp_drag_1finger",
+          "src": "tp_drag_1finger.gif"
+        },
+        {
+          "key": "tp_drag_double_tap",
+          "src": "tp_drag_double_tap.gif"
+        },
+        {
+          "key": "tp_drag_3finger",
+          "src": "tp_drag_3finger.gif"
+        },
+        {
+          "key": "tp_scroll_natural",
+          "src": "tp_scroll_natural.gif"
+        },
+        {
+          "key": "tp_scroll_standard",
+          "src": "tp_scroll_standard.gif"
+        },
+        {
+          "key": "tp_app_expose_3fingers",
+          "src": "tp_app_expose_3fingers.gif"
+        },
+        {
+          "key": "tp_app_expose_4fingers",
+          "src": "tp_app_expose_4fingers.gif"
+        },
+        {
+          "key": "tp_launchpad",
+          "src": "tp_launchpad.gif"
+        },
+        {
+          "key": "tp_mission_control_3fingers",
+          "src": "tp_mission_control_3fingers.gif"
+        },
+        {
+          "key": "tp_mission_control_4fingers",
+          "src": "tp_mission_control_4fingers.gif"
+        },
+        {
+          "key": "tp_notification_center",
+          "src": "tp_notification_center.gif"
+        },
+        {
+          "key": "tp_show_desktop",
+          "src": "tp_show_desktop.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers",
+          "src": "tp_swipe_2fingers.gif"
+        },
+        {
+          "key": "tp_swipe_2fingers_reverse",
+          "src": "tp_swipe_2fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_3fingers",
+          "src": "tp_swipe_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers",
+          "src": "tp_swipe_fullscreen_3fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_3fingers_reverse",
+          "src": "tp_swipe_fullscreen_3fingers_reverse.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers",
+          "src": "tp_swipe_fullscreen_4fingers.gif"
+        },
+        {
+          "key": "tp_swipe_fullscreen_4fingers_reverse",
+          "src": "tp_swipe_fullscreen_4fingers_reverse.gif"
+        },
+        {
+          "key": "tp_click_2fingers",
+          "src": "tp_click_2fingers.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_right",
+          "src": "tp_click_1finger_bottom_right.gif"
+        },
+        {
+          "key": "tp_click_1finger_bottom_left",
+          "src": "tp_click_1finger_bottom_left.gif"
+        },
+        {
+          "key": "tp_tap_2fingers",
+          "src": "tp_tap_2fingers.gif"
+        },
+        {
+          "key": "tp_rotate",
+          "src": "tp_rotate.gif"
+        },
+        {
+          "key": "tp_smart_zoom",
+          "src": "tp_smart_zoom.gif"
+        },
+        {
+          "key": "tp_zoom",
+          "src": "tp_zoom.gif"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "available_card_tags_slot.json"
+    },
+    {
+      "key": "database_defaults_gestures",
+      "src": "defaults_gesture_osx.json"
+    },
+    {
+      "key": "card_presets",
+      "src": "card_presets_tp.json"
+    }
+  ]
+}

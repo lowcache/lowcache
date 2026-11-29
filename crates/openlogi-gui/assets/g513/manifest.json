@@ -1,0 +1,153 @@
+{
+  "devices": [
+    {
+      "modelId": "g513",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_full.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g513_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_full.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g513_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_full.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g512_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g512_ext4",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g513_ext5",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext5.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_full.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g512_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g513_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g512_ext8",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g513_ext9",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g512_ext10",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

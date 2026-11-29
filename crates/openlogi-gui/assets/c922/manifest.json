@@ -1,0 +1,66 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_c922.json",
+        "destination": "{card_presets_dir}"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "085c",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_085c.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0883",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0883.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0894",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0894.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}
+

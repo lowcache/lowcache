@@ -1,0 +1,217 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4,
+        "configurationPanel": 4,
+        "borderRadius": 4
+      },
+      "assignments": [
+        {
+          "slotId": "signature-k848-8c362_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 8.6,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 13.5,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 18.4,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c265",
+          "slotName": "SLOT_NAME_APP_SWITCH",
+          "marker": {
+            "x": 23.3,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 39.09,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 44,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 50.1,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 55,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 59.86,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 64.7,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c419",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 88.2,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        },
+        {
+          "slotId": "signature-k848-8c362_c422",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "marker": {
+            "x": 93.1,
+            "y": 16.2
+          },
+          "label": {
+            "x": 0,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 11.4,
+            "minWidth": 4.3
+          }
+        }
+      ]
+    }
+  ]
+}

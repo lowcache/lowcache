@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      }
+    },
+    {
+      "key": "ziti_image",
+      "origin": {
+        "width": 402,
+        "height": 275
+      }
+    },
+    {
+      "key": "disconnection",
+      "origin": {
+        "width": 801,
+        "height": 401
+      }
+    },
+    {
+      "key": "device_inactive",
+      "origin": {
+        "width": 801,
+        "height": 401
+      }
+    },
+    {
+      "key": "device_inactive_dark",
+      "origin": {
+        "width": 801,
+        "height": 401
+      }
+    }
+  ]
+}

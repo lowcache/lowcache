@@ -1,0 +1,160 @@
+{
+  "devices": [
+    {
+      "modelId": "2b394",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "2b394_ext128",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_easyswitch_image",
+          "src": "front.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "ai_key",
+      "src": "ai_key.png"
+    },
+    {
+      "key": "ai_key_dark",
+      "src": "ai_key_dark.png"
+    },
+    {
+      "key": "application_id_zoom-img",
+      "src": "zoom_indicator.png"
+    },
+    {
+      "key": "application_id_zoom-img_dark",
+      "src": "zoom_indicator_dark.png"
+    },
+    {
+      "key": "420fd454-0c36-499d-bde4-146823b16147-img",
+      "src": "teams_indicator.png"
+    },
+    {
+      "key": "420fd454-0c36-499d-bde4-146823b16147-img_dark",
+      "src": "teams_indicator_dark.png"
+    },
+    {
+      "key": "application_id_microsoft_teams-img",
+      "src": "teams_indicator.png"
+    },
+    {
+      "key": "application_id_microsoft_teams-img_dark",
+      "src": "teams_indicator_dark.png"
+    },
+    {
+      "key": "application_id_microsoft_teams_new-img",
+      "src": "teams_indicator.png"
+    },
+    {
+      "key": "application_id_microsoft_teams_new-img_dark",
+      "src": "teams_indicator_dark.png"
+    },
+    {
+      "key": "solar_indicator1",
+      "src": "solar_indicator1.png"
+    },
+    {
+      "key": "solar_indicator1_dark",
+      "src": "solar_indicator1.png"
+    },
+    {
+      "key": "solar_indicator2",
+      "src": "solar_indicator2.png"
+    },
+    {
+      "key": "solar_indicator2_dark",
+      "src": "solar_indicator2.png"
+    },
+    {
+      "key": "solar_indicator3",
+      "src": "solar_indicator3.png"
+    },
+    {
+      "key": "solar_indicator3_dark",
+      "src": "solar_indicator3.png"
+    },
+    {
+      "key": "action_indicator",
+      "src": "action_indicator.png"
+    },
+    {
+      "key": "action_indicator_dark",
+      "src": "action_indicator_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_1",
+      "src": "easy_switch_indicator_1.png"
+    },
+    {
+      "key": "easy_switch_indicator_2",
+      "src": "easy_switch_indicator_2.png"
+    },
+    {
+      "key": "easy_switch_indicator_3",
+      "src": "easy_switch_indicator_3.png"
+    },
+    {
+      "key": "easy_switch_indicator_1_dark",
+      "src": "easy_switch_indicator_1_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_2_dark",
+      "src": "easy_switch_indicator_2_dark.png"
+    },
+    {
+      "key": "easy_switch_indicator_3_dark",
+      "src": "easy_switch_indicator_3_dark.png"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    }
+  ]
+}

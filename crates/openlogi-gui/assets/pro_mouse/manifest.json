@@ -1,0 +1,36 @@
+{
+  "devices": [
+    {
+      "modelId": "pro_mouse",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "pro_mouse_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_1.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

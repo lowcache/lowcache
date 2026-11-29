@@ -1,0 +1,175 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4,
+        "configurationPanel": 4,
+        "borderRadius": 6
+      },
+      "assignments": [
+        {
+          "slotId": "k545-4076_c84",
+          "slotName": "SLOT_NAME_BACK_BUTTON",
+          "marker": {
+            "x": 11.6,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c87",
+          "slotName": "SLOT_NAME_FORWARD_BUTTON",
+          "marker": {
+            "x": 15.85,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c238",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 20.15,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c12",
+          "slotName": "SLOT_NAME_CLOSE",
+          "marker": {
+            "x": 24.5,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c62",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 29.9,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c73",
+          "slotName": "SLOT_NAME_ZOOM_OUT",
+          "marker": {
+            "x": 34.3,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c70",
+          "slotName": "SLOT_NAME_ZOOM_IN",
+          "marker": {
+            "x": 38.6,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c110",
+          "slotName": "SLOT_NAME_SHOW_DESKTOP",
+          "marker": {
+            "x": 43,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c111",
+          "slotName": "SLOT_NAME_LOCK",
+          "marker": {
+            "x": 88.7,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        },
+        {
+          "slotId": "k545-4076_c34",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 93,
+            "y": 15
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 60
+          }
+        }
+      ]
+    }
+  ]
+}

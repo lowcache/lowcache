@@ -1,0 +1,281 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "borderRadius": 4
+      },
+      "assignments": [
+        {
+          "slotId": "k400-44068_c84",
+          "slotName": "SLOT_NAME_BACK",
+          "marker": {
+            "x": 6.8,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c34",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 11.6,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c8",
+          "slotName": "SLOT_NAME_SWITCH_APPLICATION",
+          "marker": {
+            "x": 16.4,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c79",
+          "slotName": "SLOT_NAME_RIGHT_CLICK",
+          "marker": {
+            "x": 21.1,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c62",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 25.8,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c110",
+          "slotName": "SLOT_NAME_SHOW_DESKTOP",
+          "marker": {
+            "x": 30.7,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c145",
+          "slotName": "SLOT_NAME_MAXIMIZE_WINDOW",
+          "marker": {
+            "x": 35.4,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c149",
+          "slotName": "SLOT_NAME_SWITCH_SCREEN",
+          "marker": {
+            "x": 40.2,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c111",
+          "slotName": "SLOT_NAME_LOCK",
+          "marker": {
+            "x": 59.2,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        },
+        {
+          "slotId": "k400-44068_c64",
+          "slotName": "SLOT_NAME_SLEEP",
+          "marker": {
+            "x": 64,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 109,
+            "height": 73,
+            "configPanelChangeWidth": -9.5
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_point_click_image",
+      "assignments": [
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_VERTICAL_SCROLL",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 78,
+            "y": 22
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_TAP_TO_CLICK_TP_SUPPORTED_KB",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 86,
+            "y": 29
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_HORIZONTAL_SCROLL",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 78,
+            "y": 50
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_POINTER_SETTINGS",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 86,
+            "y": 59
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          }
+        },
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_TOUCHPAD_KB_SCROLL_SETTINGS",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 78,
+            "y": 80
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_gesture_image",
+      "assignments": [
+        {
+          "slotId": "k400-44068_touchpad_settings",
+          "slotName": "SLOT_NAME_ZOOM_GESTURE",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 79,
+            "y": 48
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          }
+        }
+      ]
+    }
+  ]
+}

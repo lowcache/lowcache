@@ -1,0 +1,49 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      }
+    },
+    {
+      "key": "device_light_adjustment_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "deviceImageClass": "device_image_litra_beam",
+      "cameraViewPosition": {
+        "width": "131%",
+        "left": "-13%",
+        "height": "70%",
+        "bottom": "-2%"
+      },
+      "assignments": [
+        {
+          "slotId": "litra-beam-8c901_illumination_light_settings",
+          "slotName": "SLOT_NAME_ILLUMINATION_SETTINGS",
+          "marker": {
+            "x": 56,
+            "y": 60
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "assignmentStyles": {
+            "fontSize": "1.9vh"
+          },
+          "ledOverlayStyle": {
+            "width": "99%",
+            "height": "7.5%",
+            "top": "6%",
+            "left": "2px",
+            "borderRadius": "26px"
+          }
+        }
+      ]
+    }
+  ]
+}

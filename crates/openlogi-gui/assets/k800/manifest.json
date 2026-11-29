@@ -1,0 +1,100 @@
+{
+  "devices": [
+    {
+      "modelId": "4406e",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    },
+    {
+      "modelId": "4406e_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "battery_cable",
+          "src": "battery_cable.png"
+        },
+        {
+          "key": "fn_key_f5",
+          "src": "fn_key_f5.png"
+        },
+        {
+          "key": "fn_key_backlight",
+          "src": "fn_key_backlight.png"
+        },
+        {
+          "key": "fn_key_f5_dark",
+          "src": "fn_key_f5_dark.png"
+        },
+        {
+          "key": "fn_key_backlight_dark",
+          "src": "fn_key_backlight_dark.png"
+        },
+        {
+          "key": "device_Backlight_effect_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

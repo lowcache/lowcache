@@ -1,0 +1,86 @@
+{
+  "devices": [
+    {
+      "modelId": "c548",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "c548_ext0",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "c548_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "disconnection",
+          "src": "disconnection.png"
+        },
+        {
+          "key": "device_inactive",
+          "src": "device_inactive.gif"
+        },
+        {
+          "key": "device_inactive_dark",
+          "src": "device_inactive_dark.gif"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "c548_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "disconnection",
+          "src": "disconnection.png"
+        },
+        {
+          "key": "device_inactive",
+          "src": "device_inactive.gif"
+        },
+        {
+          "key": "device_inactive_dark",
+          "src": "device_inactive_dark.gif"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    }
+  ]
+}

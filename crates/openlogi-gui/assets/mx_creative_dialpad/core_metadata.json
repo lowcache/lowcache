@@ -1,0 +1,143 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 636,
+        "height": 1024
+      }
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 1024,
+        "height": 1024
+      },
+      "assignments": []
+    },
+    {
+      "key": "error_image",
+      "origin": {
+        "width": 800,
+        "height": 401
+      }
+    },
+    {
+      "key": "device_dial_and_roller_image",
+      "origin": {
+        "width": 1024,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "cc-dial-2bc00_dial",
+          "slotName": "SLOT_NAME_DIAL",
+          "marker": {
+            "x": 22,
+            "y": 54
+          },
+          "label": {
+            "x": -1,
+            "y": 0
+          },
+          "styles": {
+            "minWidth": 18,
+            "minHeight": 18
+          }
+        },
+        {
+          "slotId": "cc-dial-2bc00_roller",
+          "slotName": "SLOT_NAME_ROLLER",
+          "marker": {
+            "x": 85.5,
+            "y": 13
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "styles": {
+            "minWidth": 18,
+            "minHeight": 18
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -12,
+          "left": 45
+        },
+        "hotSpot": {
+          "width": 140,
+          "height": 70,
+          "borderRadius": 15
+        },
+        "layoutHotspot": {
+          "height": 7,
+          "hotspotRadius": 20
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "cc-dial-2bc00_c190",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 36.75,
+            "y": 13
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "position": 0
+        },
+        {
+          "slotId": "cc-dial-2bc00_c191",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 41.75,
+            "y": 11
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "position": 1
+        },
+        {
+          "slotId": "cc-dial-2bc00_c192",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 46.5,
+            "y": 13
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "position": 2
+        },
+        {
+          "slotId": "cc-dial-2bc00_host_change",
+          "slotName": "SLOT_NAME_EASYSWITCH_HOST_CHANGE_BUTTON",
+          "marker": {
+            "x": 40.75,
+            "y": 18
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

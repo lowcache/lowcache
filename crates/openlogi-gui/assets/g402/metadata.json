@@ -1,0 +1,135 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1345,
+        "height": 2800
+      },
+      "assignments": [
+        {
+          "slotId": "g402_g1_m1",
+          "marker": {
+            "x": 420,
+            "y": 770
+          },
+          "label": {
+            "x": -1400,
+            "y": 508
+          }
+        },
+        {
+          "slotId": "g402_g2_m1",
+          "marker": {
+            "x": 1050,
+            "y": 770
+          },
+          "label": {
+            "x": 2840,
+            "y": 770
+          }
+        },
+        {
+          "slotId": "g402_g3_m1",
+          "marker": {
+            "x": 735,
+            "y": 920
+          },
+          "label": {
+            "x": 735,
+            "y": -200
+          }
+        },
+        {
+          "slotId": "g402_g7_m1",
+          "marker": {
+            "x": 180,
+            "y": 1053
+          },
+          "label": {
+            "x": -1400,
+            "y": 1053
+          }
+        },
+        {
+          "slotId": "g402_g8_m1",
+          "marker": {
+            "x": 219,
+            "y": 758
+          },
+          "label": {
+            "x": -1400,
+            "y": 758
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": "380",
+                    "y": "1780",
+                    "width": "300",
+                    "height": "300"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "device_side",
+      "origin": {
+        "width": 804,
+        "height": 2800
+      },
+      "assignments": [
+        {
+          "slotId": "g402_g4_m1",
+          "marker": {
+            "x": 575,
+            "y": 1925
+          },
+          "label": {
+            "x": -1400,
+            "y": 1925
+          }
+        },
+        {
+          "slotId": "g402_g5_m1",
+          "marker": {
+            "x": 520,
+            "y": 1625
+          },
+          "label": {
+            "x": -1400,
+            "y": 1625
+          }
+        },
+        {
+          "slotId": "g402_g6_m1",
+          "marker": {
+            "x": 226,
+            "y": 1438
+          },
+          "label": {
+            "x": -1400,
+            "y": 1375
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "width": 72000,
+    "height": 136000,
+    "depth": 41000
+  }
+}

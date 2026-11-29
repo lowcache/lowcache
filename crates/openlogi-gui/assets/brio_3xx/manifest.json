@@ -1,0 +1,234 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_brio_3xx.json",
+        "destination": "{card_presets_dir}"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "0942_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0942.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0942_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0942.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0942_ext3",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0942.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0942_ext7",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_7.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0942.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0945_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0945.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0945_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0945.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0945_ext3",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0945.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0945_ext7",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_7.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0945.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0917_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0917.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0917_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0917.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0917_ext3",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0917.json"
+        }
+      ]
+    },
+    {
+      "modelId": "0917_ext7",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_7.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_0917.json"
+        }
+      ]
+    },
+    {
+      "modelId": "094e_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_094e.json"
+        }
+      ]
+    },
+    {
+      "modelId": "094e_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_094e.json"
+        }
+      ]
+    },
+    {
+      "modelId": "094e_ext3",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_3.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_094e.json"
+        }
+      ]
+    },
+    {
+      "modelId": "094e_ext7",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_7.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_094e.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}

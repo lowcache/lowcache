@@ -1,0 +1,285 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4,
+        "configurationPanel": 5.4
+      },
+      "assignments": [
+        {
+          "slotId": "pop-keys-2b365_c110",
+          "slotName": "SLOT_NAME_SHOW_DESKTOP",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 26.9,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 32.8,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c284",
+          "slotName": "SLOT_NAME_MUTE_MIC",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 38.7,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 44.6,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 50.6,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 56.5,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 62.4,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 68.3,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 74.2,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 80.1,
+            "y": 13.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c260",
+          "slotName": "SLOT_NAME_EMOJI_1",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 91.9,
+            "y": 13.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c261",
+          "slotName": "SLOT_NAME_EMOJI_2",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 91.9,
+            "y": 27.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c262",
+          "slotName": "SLOT_NAME_EMOJI_3",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 91.9,
+            "y": 41.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c263",
+          "slotName": "SLOT_NAME_EMOJI_4",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 91.9,
+            "y": 54.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "pop-keys-2b365_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "slotShape": "popKeyCirCle",
+          "marker": {
+            "x": 91.9,
+            "y": 68.2
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -8,
+          "left": 30
+        },
+        "hotSpot": {
+          "width": 126,
+          "height": 120,
+          "borderRadius": 28
+        },
+        "layoutHotspot": {
+          "height": 11,
+          "hotspotRadius": 36
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "pop-keys-2b365_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 9,
+            "y": 13.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "pop-keys-2b365_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 15,
+            "y": 13.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "pop-keys-2b365_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 20.9,
+            "y": 13.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

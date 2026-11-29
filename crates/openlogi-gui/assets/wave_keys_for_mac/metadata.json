@@ -1,0 +1,356 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "deviceImageClass": "device_image_wave_keys",
+      "assignments": [
+        {
+          "slotId": "wave-keys-2b385_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 25.25,
+            "y": 9.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 3,
+            "rotateStyle": 3,
+            "configChangedWidth": 0.5
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 30.15,
+            "y": 9.75
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 2,
+            "rotateStyle": 2,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 35.1,
+            "y": 9.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 1,
+            "rotateStyle": 1,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 40.13,
+            "y": 9.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -1,
+            "rotateStyle": -1,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c284",
+          "slotName": "SLOT_NAME_MUTE_MIC",
+          "marker": {
+            "x": 45.1,
+            "y": 9.4
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -2,
+            "rotateStyle": -2,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c321",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 49.95,
+            "y": 9.05
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -3,
+            "rotateStyle": -3,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 54.92,
+            "y": 8.42
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -4,
+            "rotateStyle": -4,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 59.85,
+            "y": 7.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -5,
+            "rotateStyle": -5,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 64.75,
+            "y": 6.45
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": -7,
+            "rotateStyle": -7,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c280",
+          "slotName": "SLOT_NAME_HOME",
+          "slotShape": "leftTopRoundEdge",
+          "marker": {
+            "x": 78.2,
+            "y": 3.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 5.8,
+            "minWidth": 2.2,
+            "configChangedWidth": 2,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c281",
+          "slotName": "SLOT_NAME_END",
+          "marker": {
+            "x": 83.5,
+            "y": 3.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 5.8,
+            "minWidth": 3.7,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c282",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 88.45,
+            "y": 3.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 5.8,
+            "minWidth": 3.7,
+            "configChangedWidth": 0.5,
+            "buttonPosition": 160
+          }
+        },
+        {
+          "slotId": "wave-keys-2b385_c283",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "slotShape": "rightTopRoundEdge",
+          "marker": {
+            "x": 93.5,
+            "y": 3.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 5.8,
+            "minWidth": 3.8,
+            "configChangedWidth": 0.8,
+            "buttonPosition": 160
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "deviceImageClass": "device_image_wave_keys",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": 0,
+          "left": 30.5
+        },
+        "hotSpot": {
+          "width": 100,
+          "height": 100,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 6,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "wave-keys-2b385_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 10.5,
+            "y": 6.8
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 8
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "wave-keys-2b385_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 15.45,
+            "y": 7.9
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 6
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "wave-keys-2b385_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 20.37,
+            "y": 8.75
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minHeight": 6,
+            "minWidth": 3.7,
+            "rotate": 4
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

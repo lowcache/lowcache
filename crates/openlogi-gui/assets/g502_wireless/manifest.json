@@ -1,0 +1,69 @@
+{
+  "devices": [
+    {
+      "modelId": "g502_wireless",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_side",
+          "src": "side.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g502_wireless_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "4c0cf13a-89e4-46e2-a41d-72908017e180"
+        },
+        {
+          "key": "device_side",
+          "src": "adad3957-a05f-491d-a938-43647ce8a16b"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_ext1.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g502_wireless_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "58ee56b0-5ca6-4e7b-b764-2d1746094b78"
+        },
+        {
+          "key": "device_side",
+          "src": "642c5810-f750-48db-99b1-9dc46f750908"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_ext2.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

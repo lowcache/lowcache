@@ -1,0 +1,76 @@
+{
+  "devices": [
+    {
+      "modelId": "8c362",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front.png"
+        }
+      ]
+    },
+    {
+      "modelId": "8c362_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "device_keys_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    },
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "wenjie_ai",
+      "src": "wenjie_ai.gif"
+    },
+    {
+      "key": "wenjie_ai_dark",
+      "src": "wenjie_ai_dark.gif"
+    },
+    {
+      "key": "logi_ai_portal",
+      "src": "logi_ai_portal.png"
+    },
+    {
+      "key": "relax_time",
+      "src": "relax_time.png"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

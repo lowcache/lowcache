@@ -1,0 +1,51 @@
+{
+  "devices": [
+    {
+      "modelId": "8c900",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_light_adjustment_image",
+          "src": "front.png"
+        },
+        {
+          "key": "device_light_back_image",
+          "src": "back.png"
+        },
+        {
+          "key": "video_calls",
+          "src": "video_calls.png"
+        },
+        {
+          "key": "browsers",
+          "src": "browsers.png"
+        },
+        {
+          "key": "editing",
+          "src": "editing.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "onboarding_data",
+          "src": "OnboardData.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

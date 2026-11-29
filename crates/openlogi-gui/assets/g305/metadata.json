@@ -1,0 +1,101 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1400,
+        "height": 2514
+      },
+      "assignments": [
+        {
+          "slotId": "g305_g1_m1",
+          "marker": {
+            "x": 320,
+            "y": 651
+          },
+          "label": {
+            "x": -1400,
+            "y": 651
+          }
+        },
+        {
+          "slotId": "g305_g2_m1",
+          "marker": {
+            "x": 1090,
+            "y": 651
+          },
+          "label": {
+            "x": 2800,
+            "y": 651
+          }
+        },
+        {
+          "slotId": "g305_g3_m1",
+          "marker": {
+            "x": 709,
+            "y": 475
+          },
+          "label": {
+            "x": 709,
+            "y": -200
+          }
+        },
+        {
+          "slotId": "g305_g4_m1",
+          "marker": {
+            "x": 4,
+            "y": 1386
+          },
+          "label": {
+            "x": -1400,
+            "y": 1386
+          }
+        },
+        {
+          "slotId": "g305_g5_m1",
+          "marker": {
+            "x": 13,
+            "y": 976
+          },
+          "label": {
+            "x": -1400,
+            "y": 976
+          }
+        },
+        {
+          "slotId": "g305_g6_m1",
+          "marker": {
+            "x": 707,
+            "y": 892
+          },
+          "label": {
+            "x": 2800,
+            "y": 892
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_side",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      },
+      "zones": [
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "polygon",
+                  "points": "445.7 1541.2 995.1 1866.5 1031.1 2222.5 895.1 2530.5 635.1 2689.7 365.3 2516.5 365.3 1934.5 445.7 1541.1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

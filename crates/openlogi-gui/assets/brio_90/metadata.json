@@ -1,0 +1,35 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1280,
+        "height": 800
+      }
+    },
+    {
+      "key": "device_camera_image",
+      "origin": {
+        "width": 396,
+        "height": 396
+      },
+      "deviceImageClass": "device_image_camera",
+      "defaultPresetsNamesPerTab": [
+        "CEZANNE_PRESETS_EXPOSURE_DEFAULT",
+        "CEZANNE_PRESETS_IMAGE_DEFAULT"
+      ],
+      "presetIconColors": [
+        {
+          "CEZANNE_PRESETS_IMAGE_BLACK_WHITE": "rgb(57, 57, 57)"
+        }
+      ],
+      "assignments": [
+        {
+          "slotId": "brio-90-0949_webcam_camera_settings",
+          "slotName": "SLOT_NAME_WEBCAM_CAMERA_SETTINGS",
+          "disableAssignmentClick": true
+        }
+      ]
+    }
+  ]
+}

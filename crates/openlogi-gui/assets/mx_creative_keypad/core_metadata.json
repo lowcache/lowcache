@@ -1,0 +1,58 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "key": "error_image",
+      "origin": {
+        "width": 800,
+        "height": 416
+      }
+    },
+    {
+      "key": "confirm_image",
+      "origin": {
+        "width": 800,
+        "height": 416
+      }
+    },
+    {
+      "key": "device_buttons_image",
+      "origin": {
+        "width": 1024,
+        "height": 1024
+      },
+      "assignments": []
+    },
+    {
+      "key": "device_brightness_image",
+      "origin": {
+        "width": 1024,
+        "height": 1024
+      },
+      "assignments": [
+        {
+          "slotId": "cc-keys-8c354_brightness_settings",
+          "slotName": "SLOT_NAME_BRIGHTNESS",
+          "marker": {
+            "x": 47.5,
+            "y": 40
+          },
+          "label": {
+            "x": 1,
+            "y": 0
+          },
+          "styles": {
+            "minWidth": 18,
+            "minHeight": 18
+          }
+        }
+      ]
+    }
+  ]
+}

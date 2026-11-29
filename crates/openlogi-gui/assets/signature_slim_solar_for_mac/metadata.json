@@ -1,0 +1,406 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4.18,
+        "configurationPanel": 4.65,
+        "borderRadius": 5
+      },
+      "assignments": [
+        {
+          "slotId": "signature-solar-mac-2b392_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 9.15,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 13.6,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 18,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 22.4,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 26.84,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 31.25,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 35.65,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "marker": {
+            "x": 40.1,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 44.5,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "marker": {
+            "x": 48.9,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 53.3,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 57.7,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 62.15,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c419",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 81.2,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c284",
+          "slotName": "SLOT_NAME_MUTE_UNMUTE_AUDIO",
+          "marker": {
+            "x": 85.6,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c428",
+          "slotName": "SLOT_NAME_DO_NOTHING",
+          "marker": {
+            "x": 90,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c285",
+          "slotName": "SLOT_NAME_DO_NOT_DISTURB",
+          "marker": {
+            "x": 94.45,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c280",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 71.65,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c281",
+          "slotName": "SLOT_NAME_END",
+          "marker": {
+            "x": 71.65,
+            "y": 43.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c282",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 76.05,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c283",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "marker": {
+            "x": 76.05,
+            "y": 43.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 120
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -24,
+          "left": 4
+        },
+        "hotSpot": {
+          "height": 95,
+          "borderRadius": 5
+        },
+        "layoutHotspot": {
+          "height": 11,
+          "width": 11.3,
+          "hotspotRadius": 8
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "signature-solar-mac-2b392_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 67.25,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 71.65,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "signature-solar-mac-2b392_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 76.05,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

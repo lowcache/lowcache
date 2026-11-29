@@ -1,0 +1,58 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_streamcam.json",
+        "destination": "{card_presets_dir}"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "0893",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0893_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0893_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}
+

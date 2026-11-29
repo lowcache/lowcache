@@ -1,0 +1,127 @@
+{
+  "installer": {
+    "files": [
+      {
+        "source": "card_presets_0944.json",
+        "destination": "{card_presets_dir}"
+      }
+    ]
+  },
+  "devices": [
+    {
+      "modelId": "0944",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "ai_enhanced_image",
+          "src": "ai_enhanced_image_ext1.png"
+        },
+        {
+          "key": "camera_mic_sound_image",
+          "src": "sound_ext1.png"
+        },
+        {
+          "key": "privacy_shutter_image",
+          "src": "privacy_shutter_ext1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0944_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        },
+        {
+          "key": "ai_enhanced_image",
+          "src": "ai_enhanced_image_ext1.png"
+        },
+        {
+          "key": "camera_mic_sound_image",
+          "src": "sound_ext1.png"
+        },
+        {
+          "key": "privacy_shutter_image",
+          "src": "privacy_shutter_ext1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0944_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        },
+        {
+          "key": "ai_enhanced_image",
+          "src": "ai_enhanced_image_ext2.png"
+        },
+        {
+          "key": "camera_mic_sound_image",
+          "src": "sound_ext2.png"
+        },
+        {
+          "key": "privacy_shutter_image",
+          "src": "privacy_shutter_ext2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0944_ext7",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_7.png"
+        },
+        {
+          "key": "ai_enhanced_image",
+          "src": "ai_enhanced_image_ext7.png"
+        },
+        {
+          "key": "camera_mic_sound_image",
+          "src": "sound_ext7.png"
+        },
+        {
+          "key": "privacy_shutter_image",
+          "src": "privacy_shutter_ext7.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    },
+    {
+      "key": "gif_image_adjust",
+      "src": "gif_image_adjust.gif"
+    },
+    {
+      "key": "gif_showmode",
+      "src": "gif_showmode.gif"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    }
+  ]
+}
+

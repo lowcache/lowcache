@@ -1,0 +1,122 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1440,
+        "height": 2791
+      },
+      "assignments": [
+        {
+          "slotId": "g703hero_g1_m1",
+          "marker": {
+            "x": 387,
+            "y": 663
+          },
+          "label": {
+            "x": -1400,
+            "y": 663
+          }
+        },
+        {
+          "slotId": "g703hero_g2_m1",
+          "marker": {
+            "x": 1113,
+            "y": 663
+          },
+          "label": {
+            "x": 2840,
+            "y": 663
+          }
+        },
+        {
+          "slotId": "g703hero_g3_m1",
+          "marker": {
+            "x": 760,
+            "y": 656
+          },
+          "label": {
+            "x": 760,
+            "y": -200
+          }
+        },
+        {
+          "slotId": "g703hero_g4_m1",
+          "marker": {
+            "x": 123,
+            "y": 1525
+          },
+          "label": {
+            "x": -1400,
+            "y": 1525
+          }
+        },
+        {
+          "slotId": "g703hero_g5_m1",
+          "marker": {
+            "x": 123,
+            "y": 1136
+          },
+          "label": {
+            "x": -1400,
+            "y": 1136
+          }
+        },
+        {
+          "slotId": "g703hero_g6_m1",
+          "marker": {
+            "x": 760,
+            "y": 1136
+          },
+          "label": {
+            "x": 2840,
+            "y": 1136
+          }
+        }
+      ],
+      "zones": [
+        {
+          "id": "ZONE_BRANDING",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 515,
+                    "y": 1694,
+                    "width": 379,
+                    "height": 395
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ZONE_PRIMARY",
+          "components": [
+            {
+              "renderings": [
+                {
+                  "type": "rect",
+                  "rect": {
+                    "x": 678,
+                    "y": 444,
+                    "width": 133,
+                    "height": 465
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "dimensions": {
+    "width": 68000,
+    "height": 124000,
+    "depth": 43000
+  }
+}

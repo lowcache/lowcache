@@ -1,0 +1,118 @@
+{
+  "devices": [
+    {
+      "modelId": "6b505",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_core.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b505_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b505_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b505_ext3",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext3.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext3.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "core_metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    },
+    {
+      "key": "device_background",
+      "src": "R500_laserani.gif"
+    },
+    {
+      "key": "device_background_dark",
+      "src": "R500_laserani_dark.gif"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_recommendation_slots",
+      "src": "recommendation_slots.json"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 2182,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 2182,
+        "height": 728
+      },
+      "assignments": [
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c423",
+          "slotName": "SLOT_NAME_BACKLIGHT_CYCLING",
+          "marker": {
+            "x": 34.55,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c433",
+          "slotName": "SLOT_NAME_BACKLIGHT_EFFECTS",
+          "marker": {
+            "x": 39.25,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 43.95,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 48.7,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 56.7,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 61.45,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 66.15,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 70.85,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c419",
+          "slotName": "SLOT_NAME_END",
+          "marker": {
+            "x": 82.65,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c420",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 87.4,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c421",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "marker": {
+            "x": 92.15,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_Backlight_effect_image",
+      "useDiagonalLabelPosition": true,
+      "origin": {
+        "width": 2182,
+        "height": 800
+      },
+      "assignments": [
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_backlighting_settings",
+          "slotName": "SLOT_NAME_BACKLIGHT_CYCLING",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 30.65,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_backlight_effects",
+          "slotName": "SLOT_NAME_BACKLIGHT_EFFECTS",
+          "showHotspotLabelOnly": true,
+          "marker": {
+            "x": 42.35,
+            "y": 11.35
+          },
+          "label": {
+            "x": 1,
+            "y": -1
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 2182,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -40,
+          "left": 31
+        },
+        "hotSpot": {
+          "width": 100,
+          "height": 100,
+          "borderRadius": 4
+        },
+        "layoutHotspot": {
+          "height": 11,
+          "hotspotRadius": 6
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 12.65,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 17.15,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 21.9,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          },
+          "card": {},
+          "position": 2
+        },
+        {
+          "slotId": "alto-keys-k98s-plus-ab3a0_c431",
+          "slotName": "SLOT_NAME_EASYSWITCH_4",
+          "marker": {
+            "x": 26.65,
+            "y": 11.35
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "assignmentStyles": {
+            "minWidth": "3.3"
+          },
+          "card": {},
+          "position": 3
+        }
+      ]
+    }
+  ]
+}

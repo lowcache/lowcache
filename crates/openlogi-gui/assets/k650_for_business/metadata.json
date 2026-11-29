@@ -1,0 +1,455 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4.2,
+        "configurationPanel": 4.5,
+        "borderRadius": 4
+      },
+      "assignments": [
+        {
+          "slotId": "k650-for-business-2b370_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 11.4,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 15.7,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 20,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c265",
+          "slotName": "SLOT_NAME_APP_SWITCH",
+          "marker": {
+            "x": 24.3,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 29.7,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 34.15,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 38.5,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c284",
+          "slotName": "SLOT_NAME_MUTE_UNMUTE_AUDIO",
+          "marker": {
+            "x": 42.8,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c206",
+          "slotName": "SLOT_NAME_BACK",
+          "marker": {
+            "x": 48.2,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c287",
+          "slotName": "SLOT_NAME_REFRESH",
+          "marker": {
+            "x": 52.6,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c238",
+          "slotName": "SLOT_NAME_NEW_TAB",
+          "marker": {
+            "x": 57,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c288",
+          "slotName": "SLOT_NAME_CLOSE_TAB",
+          "marker": {
+            "x": 61.3,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c166",
+          "slotName": "SLOT_NAME_METRO_SETTINGS",
+          "marker": {
+            "x": 70.9,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c24",
+          "slotName": "SLOT_NAME_PRINT",
+          "marker": {
+            "x": 75.1,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c10",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 80.3,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c110",
+          "slotName": "SLOT_NAME_SHOW_DESKTOP",
+          "marker": {
+            "x": 84.5,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c212",
+          "slotName": "SLOT_NAME_SEARCH",
+          "marker": {
+            "x": 88.75,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c111",
+          "slotName": "SLOT_NAME_LOCK",
+          "marker": {
+            "x": 93,
+            "y": 14.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 66
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c221",
+          "slotName": "SLOT_NAME_INPUT_LANGUAGE",
+          "isSixPackConfiguration": true,
+          "marker": {
+            "x": 66.45,
+            "y": 23.7
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 100,
+            "width": 106
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "slotShape": "circle",
+          "marker": {
+            "x": 20.9,
+            "y": 4.65
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "slotShape": "circle",
+          "marker": {
+            "x": 25.2,
+            "y": 4.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "slotShape": "circle",
+          "marker": {
+            "x": 29.5,
+            "y": 4.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "slotShape": "circle",
+          "marker": {
+            "x": 67.5,
+            "y": 4.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "slotShape": "circle",
+          "marker": {
+            "x": 71.65,
+            "y": 4.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "slotShape": "circle",
+          "marker": {
+            "x": 75.9,
+            "y": 4.6
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c280",
+          "slotName": "SLOT_NAME_HOME",
+          "isSixPackConfiguration": true,
+          "marker": {
+            "x": 70.9,
+            "y": 23.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 100
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c281",
+          "slotName": "SLOT_NAME_END",
+          "isSixPackConfiguration": true,
+          "marker": {
+            "x": 70.8,
+            "y": 33.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 97,
+            "width": 101
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c282",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "isSixPackConfiguration": true,
+          "marker": {
+            "x": 75,
+            "y": 23.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 97
+          }
+        },
+        {
+          "slotId": "k650-for-business-2b370_c283",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "isSixPackConfiguration": true,
+          "marker": {
+            "x": 75,
+            "y": 33.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "height": 95
+          }
+        }
+      ]
+    }
+  ]
+}

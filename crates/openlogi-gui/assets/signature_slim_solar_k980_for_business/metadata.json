@@ -1,0 +1,482 @@
+{
+  "images": [
+    {
+      "key": "device_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      }
+    },
+    {
+      "key": "device_keys_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "hotSpotWidth": {
+        "devicePanel": 4.3,
+        "configurationPanel": 4.3,
+        "borderRadius": 5
+      },
+      "assignments": [
+        {
+          "slotId": "signature-solar-b2b-2b394_c199",
+          "slotName": "SLOT_NAME_BRIGHTNESS_DOWN",
+          "marker": {
+            "x": 9.15,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c200",
+          "slotName": "SLOT_NAME_BRIGHTNESS_UP",
+          "marker": {
+            "x": 13.6,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c224",
+          "slotName": "SLOT_NAME_MISSION_CONTROL",
+          "marker": {
+            "x": 18,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c265",
+          "slotName": "SLOT_NAME_APP_SWITCH",
+          "marker": {
+            "x": 22.4,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 96,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c259",
+          "slotName": "SLOT_NAME_DICTATION",
+          "marker": {
+            "x": 26.84,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c264",
+          "slotName": "SLOT_NAME_EMOJI",
+          "marker": {
+            "x": 31.25,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c266",
+          "slotName": "SLOT_NAME_SCREEN_CAPTURE",
+          "marker": {
+            "x": 35.65,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 96,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c228",
+          "slotName": "SLOT_NAME_PREVIOUS",
+          "marker": {
+            "x": 40.1,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c229",
+          "slotName": "SLOT_NAME_PLAY_PAUSE",
+          "marker": {
+            "x": 44.5,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c230",
+          "slotName": "SLOT_NAME_NEXT",
+          "marker": {
+            "x": 48.9,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c231",
+          "slotName": "SLOT_NAME_MUTE",
+          "marker": {
+            "x": 53.3,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c232",
+          "slotName": "SLOT_NAME_VOLUME_DOWN",
+          "marker": {
+            "x": 57.7,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c233",
+          "slotName": "SLOT_NAME_VOLUME_UP",
+          "marker": {
+            "x": 62.15,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c419",
+          "slotName": "SLOT_NAME_CALCULATOR",
+          "marker": {
+            "x": 81.2,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c284",
+          "slotName": "SLOT_NAME_MUTE_MIC",
+          "marker": {
+            "x": 85.6,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c428",
+          "slotName": "ASSIGNMENT_NAME_DONOTHING",
+          "marker": {
+            "x": 90,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c111",
+          "slotName": "SLOT_NAME_LOCK",
+          "marker": {
+            "x": 94.45,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 94
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c278",
+          "slotName": "SLOT_NAME_INSERT",
+          "marker": {
+            "x": 67.25,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c280",
+          "slotName": "SLOT_NAME_HOME",
+          "marker": {
+            "x": 71.65,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c281",
+          "slotName": "SLOT_NAME_END",
+          "marker": {
+            "x": 71.65,
+            "y": 43.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 95,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c282",
+          "slotName": "SLOT_NAME_PAGE_UP",
+          "marker": {
+            "x": 76.05,
+            "y": 30
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 97,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c283",
+          "slotName": "SLOT_NAME_PAGE_DOWN",
+          "marker": {
+            "x": 76.05,
+            "y": 43.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 97,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c429",
+          "slotName": "ONBOARD_AI_KEY_TITLE",
+          "isNotSupportedForExtId": [
+            "128"
+          ],
+          "marker": {
+            "x": 60.2,
+            "y": 83.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 142,
+            "height": 120
+          }
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c430",
+          "slotName": "ASSIGNMENT_NAME_HANJA",
+          "isNotSupportedForExtId": [
+            "0"
+          ],
+          "marker": {
+            "x": 60.2,
+            "y": 83.3
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "styles": {
+            "width": 142,
+            "height": 120
+          }
+        }
+      ]
+    },
+    {
+      "key": "device_easyswitch_image",
+      "origin": {
+        "width": 1872,
+        "height": 728
+      },
+      "layoutPosition": {
+        "easySwitch": {
+          "top": -24,
+          "left": 4
+        },
+        "hotSpot": {
+          "width": 95,
+          "height": 94,
+          "borderRadius": 5
+        },
+        "layoutHotspot": {
+          "height": 11,
+          "width": 11.3,
+          "hotspotRadius": 8
+        }
+      },
+      "assignments": [
+        {
+          "slotId": "signature-solar-b2b-2b394_c209",
+          "slotName": "SLOT_NAME_EASYSWITCH_1",
+          "marker": {
+            "x": 67.25,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 0
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c210",
+          "slotName": "SLOT_NAME_EASYSWITCH_2",
+          "marker": {
+            "x": 71.65,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 1
+        },
+        {
+          "slotId": "signature-solar-b2b-2b394_c211",
+          "slotName": "SLOT_NAME_EASYSWITCH_3",
+          "marker": {
+            "x": 76.05,
+            "y": 19.5
+          },
+          "label": {
+            "x": -1,
+            "y": -1
+          },
+          "card": {},
+          "position": 2
+        }
+      ]
+    }
+  ]
+}

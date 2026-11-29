@@ -1,0 +1,44 @@
+{
+  "devices": [
+    {
+      "modelId": "g403_wireless",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        }
+      ]
+    },
+    {
+      "modelId": "g403_wired",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_1.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata_1.json"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "battery",
+      "src": "battery.xml"
+    },
+    {
+      "key": "default_configurations",
+      "src": "default_configurations.json"
+    }
+  ]
+}

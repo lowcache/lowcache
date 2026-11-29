@@ -1,0 +1,167 @@
+{
+  "devices": [
+    {
+      "modelId": "6b503",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_vibration_image",
+          "src": "front_core.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_core.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b503_ext1",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_vibration_image",
+          "src": "front_ext1.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b503_ext2",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_vibration_image",
+          "src": "front_ext2.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b503_ext6",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "device_vibration_image",
+          "src": "front_ext6.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext6.png"
+        }
+      ]
+    },
+    {
+      "modelId": "6b503_ext7",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front_ext7.png"
+        },
+        {
+          "key": "device_buttons_image",
+          "src": "front_ext7.png"
+        },
+        {
+          "key": "device_timer_image",
+          "src": "front_ext7.png"
+        },
+        {
+          "key": "device_vibration_image",
+          "src": "front_ext7.png"
+        },
+        {
+          "key": "device_timer",
+          "src": "front_ext7.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "pointer-highlight",
+      "src": "pointer-highlight.gif"
+    },
+    {
+      "key": "pointer-highlight_dark",
+      "src": "pointer-highlight_dark.gif"
+    },
+    {
+      "key": "pointer-magnify",
+      "src": "pointer-magnify.gif"
+    },
+    {
+      "key": "pointer-magnify_dark",
+      "src": "pointer-magnify_dark.gif"
+    },
+    {
+      "key": "pointer-laser",
+      "src": "pointer-laser.gif"
+    },
+    {
+      "key": "pointer-laser_dark",
+      "src": "pointer-laser_dark.gif"
+    },
+    {
+      "key": "image_metadata",
+      "src": "core_metadata.json"
+    },
+    {
+      "key": "onboarding_data",
+      "src": "OnboardData.json"
+    }
+  ]
+}

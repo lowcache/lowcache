@@ -1,0 +1,59 @@
+{
+  "devices": [
+    {
+      "modelId": "0943",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0943_ext1",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_1.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0943_ext2",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_2.png"
+        }
+      ]
+    },
+    {
+      "modelId": "0943_ext3",
+      "resources": [
+        {
+          "key": "device_camera_image",
+          "src": "front_ext_3.png"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "key": "manifest",
+      "src": "manifest.json"
+    },
+    {
+      "key": "image_metadata",
+      "src": "metadata.json"
+    },
+    {
+      "key": "database_defaults_slots",
+      "src": "defaults_slot.json"
+    },
+    {
+      "key": "database_availability_slots",
+      "src": "availability_slots.json"
+    }
+  ]
+}
+

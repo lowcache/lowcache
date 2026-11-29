@@ -1,0 +1,22 @@
+{
+  "devices": [
+    {
+      "modelId": "g613",
+      "resources": [
+        {
+          "key": "device_image",
+          "src": "front.png"
+        },
+        {
+          "key": "image_metadata",
+          "src": "metadata.json"
+        },
+        {
+          "key": "manifest",
+          "src": "manifest.json"
+        }
+      ]
+    }
+  ],
+  "resources": []
+}
