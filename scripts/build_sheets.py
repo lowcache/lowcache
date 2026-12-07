@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+     #!/usr/bin/env python3
 """Compose the LOWCACHE profile sheets into assets/*.svg.
 
     nix-shell -p 'python3.withPackages(p:[p.fonttools p.brotli])' \
@@ -473,8 +473,10 @@ TITLE_BLOCK = [
 ]
 
 LINKS = [
-    ("BLOG", "infernalcode.com"),
-    ("WIKI", "wiki.infernalcode.com"),
+    ("MAIN", "lowcache.co"),  
+    ("BLOG", "volatilecache.tech"),
+    ("WIKI", "wiki.volatilecache.tech"),
+    ("APPS", "volatilecache.app"),
     ("CODE", "github.com/lowcache"),
     ("TIPS", "buymeacoffee.com/lowcache"),
 ]
@@ -523,9 +525,9 @@ def sheet_lc900() -> str:
             W, H,
             ["bc700", "bw400", "jb400", "jb700"],
             "Lowcache — sheet LC-900, title block",
-            "Drawing title block: title, drawn by lowcache, sheet range LC-000 to "
-            "LC-900, revision 2026-08-17, scale not to scale. Reference links to "
-            "infernalcode.com, wiki.infernalcode.com and github.com/lowcache.",
+            "Drawing title block: title, drawn, lowcache liquidity, sheet range LC-000 to "
+            "LC-900, rev.2.1.0, LowCache DevOPs, Impermanence in execution, Volatility by design. Volatile Cache Systems"
+            "lowcache.co, volatilecache.tech, wiki.volatilecache.tech, volatilecache.app, and github.com/lowcache.",
         )
         + "".join(body)
         + d.svg_close()
@@ -699,7 +701,7 @@ def sheet_lc100_narrow() -> str:
             NW, H, ["bc700", "bw400", "jb400", "jb700"],
             "Lowcache — sheet LC-100, repository index",
             "Narrow-viewport edition of the repository index: volnixos, mcp-box, "
-            "memd, volinit and noctalia-claude-plugin, each with its contents and "
+            "memd, volinit and rubberbandbox, each with its contents and "
             "primary stack, closing on a note about generative AI in the work.",
             extra_defs=d.hatch("cauthatch", MARK, 0.20, 5.0),
         )
@@ -820,8 +822,8 @@ def sheet_lc900_narrow() -> str:
         d.svg_open(
             NW, H, ["bc700", "bw400", "jb400", "jb700"],
             "Lowcache — sheet LC-900, title block",
-            "Narrow-viewport edition of the title block, with reference links to "
-            "infernalcode.com, wiki.infernalcode.com and github.com/lowcache.",
+            "Narrow-viewport server stack. Ai stack built with claude. muse. gemini, codex, opencode "
+            "lowcache.co, volatilecache.tech, wiki.volatilecache.tech, volatilecache.app, and github.com/lowcache.",
         )
         + "".join(_narrow_frame(H)) + "".join(body) + d.svg_close()
     )
