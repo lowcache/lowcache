@@ -4,11 +4,11 @@
   "languages": [
     {
       "name": "Python",
-      "pct": 48.8
+      "pct": 49.0
     },
     {
       "name": "Nix",
-      "pct": 17.7
+      "pct": 17.6
     },
     {
       "name": "Luau",
