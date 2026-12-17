@@ -7,9 +7,10 @@
 
   GitHub strips SMIL/CSS animation from <img>-embedded SVGs (verified on the
   earlier animated-terminal attempt), so every animated panel ships as a
-  looping GIF. The visual language is volinit's: obsidian ground, bone text,
-  ember accents, crimson warnings, 5x7 dot-matrix wordmark, wireframe meshes,
-  thin HUD frames and barcodes.
+  looping GIF. The visual language is volinit's HUD re-skinned to the
+  blueprint palette: deep paper ground, ink-white text, blueprint-blue accent,
+  pink redline highlights, 5x7 dot-matrix wordmark, wireframe meshes, thin HUD
+  frames and barcodes.
 
   No markdown headings on purpose: the panels carry their own typography, and
   GitHub's h1/h2 styling would cut across it. No external images or badges

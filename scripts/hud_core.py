@@ -1,8 +1,10 @@
 """volinit-style HUD primitives for the animated profile assets.
 
 Palette and mechanics are lifted from volinit's terminal UI (src/theme.rs,
-src/ui.rs, src/wire/shapes.rs): ember accents, bone text, crimson warnings on
-obsidian, 5x7 dot-matrix wordmark, thin frames, wireframe meshes, barcodes.
+src/ui.rs, src/wire/shapes.rs) and re-skinned to the blueprint tokens
+(scripts/drawset.py): blueprint blue accent, ink-white text, pink redline
+highlights on obsidian-blue paper. 5x7 dot-matrix wordmark, thin frames,
+wireframe meshes, barcodes.
 Rendered at 2x and downsampled for crisp hairlines; frames become GIFs.
 """
 
@@ -20,16 +22,16 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 SS = 2  # supersample factor
 
-# volinit EMBER palette (src/theme.rs)
-BG = (12, 10, 12)
-FG = (255, 240, 216)
-MID = (206, 184, 164)
-DIM = (164, 135, 119)
-LINE = (80, 54, 46)
-ACCENT = (255, 135, 56)
-ON_ACCENT = (12, 10, 12)
-ERROR = (255, 79, 91)
-SURFACE = (42, 24, 18)
+# Blueprint tokens (scripts/drawset.py): paper, ink, hair, cons blue, mark pink
+BG = (11, 16, 22)
+FG = (234, 242, 250)
+MID = (151, 163, 180)
+DIM = (124, 136, 153)
+LINE = (38, 49, 63)
+ACCENT = (95, 176, 208)
+ON_ACCENT = (11, 16, 22)
+ERROR = (255, 61, 142)
+SURFACE = (22, 32, 45)
 
 
 def blend(a, b, t):

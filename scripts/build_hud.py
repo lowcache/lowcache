@@ -5,8 +5,9 @@
       --run 'python3 scripts/build_hud.py'
 
 Visual language and motion are ported from volinit (the volnix terminal admin
-panel): obsidian ground, bone text, ember accent, crimson warnings, 5x7
-dot-matrix wordmark, wireframe meshes, barcodes, thin HUD frames.
+panel) and re-skinned to the blueprint palette: deep paper ground, ink-white
+text, blueprint-blue accent, pink redline highlights, 5x7 dot-matrix wordmark,
+wireframe meshes, barcodes, thin HUD frames.
 
 GitHub strips SMIL/CSS animation from <img>-embedded SVGs, so every animated
 panel ships as a GIF. Content is read from assets/stats.json and the same
@@ -202,7 +203,10 @@ def scene_boot(t, T=BOOT_T):
                 tw = 0.5 + 0.5 * math.sin(2 * math.pi * (t / T * 3.0) + seed)
                 if seed % 3 == 0:
                     continue
-                col = blend(BG, DIM, 0.22 + 0.30 * tw)
+                if seed % 7 == 0:
+                    col = blend(BG, ERROR, 0.24 + 0.34 * tw)
+                else:
+                    col = blend(BG, DIM, 0.22 + 0.30 * tw)
                 if seed % 4 == 0:
                     cv.line(bx + 3, by + 2, bx + s - 4, by + s - 3, col, 1)
                 else:
@@ -221,8 +225,10 @@ def scene_boot(t, T=BOOT_T):
             if glint_a <= t <= glint_b:
                 sweep = (t - glint_a) / (glint_b - glint_a)
                 d = x_frac - sweep
-                g = math.exp(-(d / 0.075) ** 2)
-                col = blend(col, FG, 0.55 * g)
+                g = math.exp(-(d / 0.07) ** 2)
+                gp = math.exp(-((d + 0.11) / 0.045) ** 2)
+                col = blend(col, FG, 0.62 * g)
+                col = blend(col, ERROR, 0.42 * gp)
             if glint_b < t:
                 # flicker at the death edge
                 if t >= death_t:
@@ -244,11 +250,11 @@ def scene_boot(t, T=BOOT_T):
     fade = 1.0 - phase(t, death_start, death_start + 0.55)
     if t > p_start and fade > 0.01:
         pulse = 0.62 + 0.38 * (0.5 + 0.5 * math.sin(2 * math.pi * 0.8 * t))
-        cv.text(W / 2, y0 + rows * s + 34, prompt, size=11.5, weight=700, color=blend(BG, ACCENT, pulse * fade), tracking=2.2, anchor="c")
+        cv.text(W / 2, y0 + rows * s + 34, prompt, size=11.5, weight=700, color=blend(BG, ERROR, pulse * fade), tracking=2.2, anchor="c")
         # blinking cursor beside the prompt
         if int(t * 2.0) % 2 == 0:
             pw = text_width(prompt, 11.5, 700, 2.2)
-            cv.rect(W / 2 + pw / 2 + 8, y0 + rows * s + 35, 8, 13, fill=blend(BG, ACCENT, 0.85 * fade))
+            cv.rect(W / 2 + pw / 2 + 8, y0 + rows * s + 35, 8, 13, fill=blend(BG, FG, 0.9 * fade))
     return cv
 
 
@@ -352,7 +358,7 @@ def scene_root(t, T=ROOT_T):
     cv.poly([(mx, my + 1), (mx + 8, my + 7), (mx, my + 13)], fill=ACCENT)
     mw = cv.text(L + 18, 378, main, size=12, weight=500, color=FG, tracking=0.3)
     if int(t * 2.2) % 2 == 0:
-        cv.rect(L + 18 + mw + 4, 379, 8, 14, fill=ACCENT)
+        cv.rect(L + 18 + mw + 4, 379, 8, 14, fill=ERROR)
     cv.text(L + 18, 400, sub, size=10.5, weight=400, color=DIM, tracking=0.5)
 
     footer(cv, ROOT_H, hints=[("< >", "SELECT"), ("ENTER", "ENGAGE"), ("UP", "BACK"), ("ESC", "ABORT -> SHELL")])
@@ -660,9 +666,9 @@ def scene_repos(t, T=RP_T):
     box_h = 12 + 17 + len(lines) * 15 + 8
     cv.rect(nx, ny, nw, box_h, fill=blend(BG, SURFACE, 0.26))
     frame(cv, nx, ny, nw, box_h, LINE, 1)
-    cv.rect(nx, ny, 2.5, box_h, fill=ACCENT)
+    cv.rect(nx, ny, 2.5, box_h, fill=ERROR)
     cv.chip(nx + 12, ny + 8, "GENERAL NOTE — ON TOOLING", size=9, weight=700, tracking=1.4,
-            bg=ACCENT, fg=ON_ACCENT, padx=5)
+            bg=ERROR, fg=ON_ACCENT, padx=5)
     for j, ln in enumerate(lines):
         cv.text(nx + 12, ny + 28 + j * 15, ln, size=11, weight=400, color=MID, tracking=0.2)
 
@@ -794,7 +800,7 @@ def scene_survey(t, T=SV_T):
         rad = 34 + 12 * (k % 3)
         bx, by = cx + math.cos(a) * rad, cy + math.sin(a) * rad
         tw = 0.5 + 0.5 * math.sin(2 * math.pi * (t / T * 2.0 + k / 5.0))
-        cv.circle(bx, by, 2.0, fill=blend(BG, ACCENT, 0.25 + 0.65 * tw))
+        cv.circle(bx, by, 2.0, fill=blend(BG, ERROR, 0.30 + 0.62 * tw))
     # icosphere
     yaw = 2 * math.pi * (t / T)
     draw_mesh(cv, SHAPES["icosphere"], cx, cy, radius, yaw, 0.36 + 0.05 * math.sin(4 * math.pi * t / T),
@@ -862,7 +868,7 @@ def scene_title(t, T=TT_T):
     cw = cv.text(L + 4 + pw + 9, py, shown, size=12.5, weight=500, color=FG, tracking=0.3)
     # cursor sits after typed text; blinks at 2Hz
     if int(t * 2.2) % 2 == 0:
-        cv.rect(L + 4 + pw + 9 + cw + 3, py + 1, 8, 15, fill=ACCENT)
+        cv.rect(L + 4 + pw + 9 + cw + 3, py + 1, 8, 15, fill=ERROR)
 
     # executed output
     out_a, out_b = 1.72, 2.9
@@ -872,7 +878,7 @@ def scene_title(t, T=TT_T):
         cv.text(L + 4, 312, typed_out, size=10.5, weight=500, color=MID, tracking=1.5)
         if t > out_b + 0.15:
             pulse = 0.62 + 0.38 * (0.5 + 0.5 * math.sin(2 * math.pi * 0.8 * t))
-            cv.text(R, 312, "[ PRESS ANY KEY ]", size=10.5, weight=700, color=blend(BG, ACCENT, pulse),
+            cv.text(R, 312, "[ PRESS ANY KEY ]", size=10.5, weight=700, color=blend(BG, ERROR, pulse),
                     tracking=1.8, anchor="r")
     elif t < out_a or t >= del_t0:
         pass
@@ -881,7 +887,7 @@ def scene_title(t, T=TT_T):
     if del_t0 <= t < del_t1:
         p = phase(t, del_t0, del_t1)
         x = L + 4 + (R - L - 8) * p
-        vline(cv, x, py - 4, py + 22, blend(BG, ACCENT, 0.5 * (1 - p)), 1)
+        vline(cv, x, py - 4, py + 22, blend(BG, ERROR, 0.55 * (1 - p)), 1)
 
     footer(cv, TT_H, hints=[("ESC", "ABORT -> SHELL")])
     return cv
