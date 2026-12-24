@@ -1,33 +1,33 @@
 {
   "followers": 1,
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "languages": [
     {
       "name": "Python",
-      "pct": 50.1
+      "pct": 51.9
     },
     {
       "name": "Nix",
-      "pct": 15.7
+      "pct": 15.1
     },
     {
       "name": "Luau",
-      "pct": 6.4
+      "pct": 6.1
     },
     {
       "name": "Go",
-      "pct": 5.6
-    },
-    {
-      "name": "Shell",
       "pct": 5.4
     },
     {
+      "name": "Shell",
+      "pct": 5.2
+    },
+    {
       "name": "HTML",
-      "pct": 4.0
+      "pct": 3.9
     }
   ],
-  "repos": 15,
+  "repos": 16,
   "since": "2022",
   "stars": 30,
   "user": "lowcache"
