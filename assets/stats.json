@@ -1,14 +1,14 @@
 {
   "followers": 1,
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "languages": [
     {
       "name": "Python",
-      "pct": 51.9
+      "pct": 52.5
     },
     {
       "name": "Nix",
-      "pct": 15.1
+      "pct": 15.0
     },
     {
       "name": "Luau",
@@ -16,15 +16,15 @@
     },
     {
       "name": "Go",
-      "pct": 5.4
+      "pct": 5.3
     },
     {
       "name": "Shell",
-      "pct": 5.2
+      "pct": 5.1
     },
     {
       "name": "HTML",
-      "pct": 3.9
+      "pct": 3.8
     }
   ],
   "repos": 16,
